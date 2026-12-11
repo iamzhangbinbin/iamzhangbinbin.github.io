@@ -1,0 +1,3620 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="张彬彬的个人技术博客">
+      
+      
+        <meta name="author" content="张彬彬">
+      
+      
+        <link rel="canonical" href="https://iamzhangbinbin.github.io/%E6%AD%A7%E9%80%94%E7%AC%94%E8%AE%B0/%E7%94%B5%E8%B7%AF/%E7%94%B5%E8%B7%AF/">
+      
+      
+        <link rel="prev" href="../../">
+      
+      
+        <link rel="next" href="../../../%E6%A1%8C%E9%9D%A2%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/">
+      
+      
+      <link rel="icon" href="../../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
+    
+    
+      
+        <title>电路 - 张彬彬的杂货铺</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../.." title="张彬彬的杂货铺" class="md-header__button md-logo" aria-label="张彬彬的杂货铺" data-md-component="logo">
+      
+  <img src="../../../img/zahuopu.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            张彬彬的杂货铺
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              电路
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="indigo"  aria-label="切换至夜间模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换至夜间模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo"  aria-label="切换至日间模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换至日间模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="分享" aria-label="分享" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/iamzhangbinbin/iamzhangbinbin.github.io" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    I'mZhangBinbin
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../MCU%E5%BC%80%E5%8F%91%E6%94%AF%E6%8C%81/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  MCU开发支持
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../MM32%20Guide/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  MM32 Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  歧途笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../%E6%A1%8C%E9%9D%A2%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  桌面软件开发
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../%E6%A0%87%E5%87%86%E4%B8%8E%E8%AE%A4%E8%AF%81/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  标准与认证
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../USB%E5%85%A5%E9%97%A8/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  USB入门
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../CAN%E5%85%A5%E9%97%A8/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  CAN入门
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../ENET%E5%85%A5%E9%97%A8/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  ENET入门
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../blog/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  博客
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../.." class="md-tabs__link">
+          
+  
+  
+    
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="张彬彬的杂货铺" class="md-nav__button md-logo" aria-label="张彬彬的杂货铺" data-md-component="logo">
+      
+  <img src="../../../img/zahuopu.png" alt="logo">
+
+    </a>
+    张彬彬的杂货铺
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/iamzhangbinbin/iamzhangbinbin.github.io" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    I'mZhangBinbin
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../MCU%E5%BC%80%E5%8F%91%E6%94%AF%E6%8C%81/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    MCU开发支持
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../MM32%20Guide/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    MM32 Guide
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    歧途笔记
+    
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            歧途笔记
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    电路
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    电路
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 1 章 电路模型和电路定律
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 1 章 电路模型和电路定律">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.2 实际电路与电路模型
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.3 电流、电压及其参考方向
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.4 电阻元件与伏安特性
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.5 受控源
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#16" class="md-nav__link">
+    <span class="md-ellipsis">
+      1.6 基尔霍夫定律
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 2 章 电阻电路的等效变换
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 2 章 电阻电路的等效变换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.2 电阻的串联与并联
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-y-" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.3 Y-Δ 等效变换
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.4 电源的等效变换
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.5 输入电阻
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 3 章 电阻电路的一般分析
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 3 章 电阻电路的一般分析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2 电路的图（拓扑基础）
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3 三种系统分析方法
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.4 方法选择速查
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 4 章 电路定理
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 4 章 电路定理">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.2 叠加定理
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.3 替代定理
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.4 戴维宁定理与诺顿定理
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.5 最大功率传输定理
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46" class="md-nav__link">
+    <span class="md-ellipsis">
+      4.6 互易定理与特勒根定理
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 5 章 含有运算放大器的电阻电路
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 5 章 含有运算放大器的电阻电路">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.2 运算放大器的电路模型
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.3 反相比例器
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      5.4 加法器、跟随器与其它运算电路
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 6 章 储能元件
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 6 章 储能元件">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.2 电容元件
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.3 电感元件
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.4 电容、电感的串并联
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65" class="md-nav__link">
+    <span class="md-ellipsis">
+      6.5 本章小结
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 7 章 一阶电路和二阶电路的时域分析
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 7 章 一阶电路和二阶电路的时域分析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.2 换路与初始条件
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.3 一阶电路的三种响应
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.4 三要素法
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.5 阶跃响应与冲激响应
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#76" class="md-nav__link">
+    <span class="md-ellipsis">
+      7.6 二阶电路
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 8 章 相量法
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 8 章 相量法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.2 复数与旋转因子
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.3 正弦量的三要素
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.4 相量表示与相量法
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#85-rlc" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.5 R、L、C 的相量关系
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#86" class="md-nav__link">
+    <span class="md-ellipsis">
+      8.6 相位关系与相量图
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 9 章 正弦稳态电路的分析
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 9 章 正弦稳态电路的分析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.2 阻抗与导纳
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.3 阻抗的频率特性
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#94" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.4 正弦稳态功率
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#95" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.5 功率因数的提高
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#96" class="md-nav__link">
+    <span class="md-ellipsis">
+      9.6 最大功率传输
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 10 章 含有耦合电感的电路
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 10 章 含有耦合电感的电路">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.2 互感现象与同名端
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#103" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.3 耦合电感的串联与并联
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#104" class="md-nav__link">
+    <span class="md-ellipsis">
+      10.4 理想变压器
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 11 章 电路的频率响应
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 11 章 电路的频率响应">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.2 网络函数
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.3 串联谐振
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#114" class="md-nav__link">
+    <span class="md-ellipsis">
+      11.4 并联谐振与滤波器
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 12 章 三相电路
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 12 章 三相电路">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.2 对称三相电源
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#123-y" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.3 Y 形与 Δ 形联接
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#124" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.4 对称三相电路的计算
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#125" class="md-nav__link">
+    <span class="md-ellipsis">
+      12.5 三相功率与测量
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 13 章 非正弦周期电流电路和信号的频谱
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 13 章 非正弦周期电流电路和信号的频谱">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131" class="md-nav__link">
+    <span class="md-ellipsis">
+      13.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132" class="md-nav__link">
+    <span class="md-ellipsis">
+      13.2 傅里叶级数展开
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133" class="md-nav__link">
+    <span class="md-ellipsis">
+      13.3 有效值、平均值与平均功率
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#134" class="md-nav__link">
+    <span class="md-ellipsis">
+      13.4 谐波分析法的计算步骤
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#135" class="md-nav__link">
+    <span class="md-ellipsis">
+      13.5 频谱
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 14 章 线性动态电路的复频域分析
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 14 章 线性动态电路的复频域分析">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.2 拉普拉斯变换及其性质
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#143" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.3 运算电路
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#144" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.4 拉氏反变换
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#145" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.5 网络函数与极点、零点
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 15 章 电路方程的矩阵形式
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 15 章 电路方程的矩阵形式">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#151" class="md-nav__link">
+    <span class="md-ellipsis">
+      15.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#152" class="md-nav__link">
+    <span class="md-ellipsis">
+      15.2 关联矩阵与割集矩阵
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#153" class="md-nav__link">
+    <span class="md-ellipsis">
+      15.3 矩阵形式的电路方程
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 16 章 二端口网络
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 16 章 二端口网络">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#161" class="md-nav__link">
+    <span class="md-ellipsis">
+      16.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#162" class="md-nav__link">
+    <span class="md-ellipsis">
+      16.2 端口变量与参数方程
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#163" class="md-nav__link">
+    <span class="md-ellipsis">
+      16.3 等效电路
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#164" class="md-nav__link">
+    <span class="md-ellipsis">
+      16.4 连接方式
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#165" class="md-nav__link">
+    <span class="md-ellipsis">
+      16.5 其它
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 17 章 非线性电路
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 17 章 非线性电路">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#171" class="md-nav__link">
+    <span class="md-ellipsis">
+      17.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#172" class="md-nav__link">
+    <span class="md-ellipsis">
+      17.2 非线性元件
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#173" class="md-nav__link">
+    <span class="md-ellipsis">
+      17.3 小信号分析法
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#174" class="md-nav__link">
+    <span class="md-ellipsis">
+      17.4 图解法与分段线性化
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18" class="md-nav__link">
+    <span class="md-ellipsis">
+      第 18 章 均匀传输线
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="第 18 章 均匀传输线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#181" class="md-nav__link">
+    <span class="md-ellipsis">
+      18.1 本章导读
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#182" class="md-nav__link">
+    <span class="md-ellipsis">
+      18.2 分布参数模型与传输线方程
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#183" class="md-nav__link">
+    <span class="md-ellipsis">
+      18.3 行波、反射与驻波
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#184-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      18.4 λ/4 阻抗变换与阻抗匹配
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#185" class="md-nav__link">
+    <span class="md-ellipsis">
+      18.5 本章要点
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../%E6%A1%8C%E9%9D%A2%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    桌面软件开发
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../%E6%A0%87%E5%87%86%E4%B8%8E%E8%AE%A4%E8%AF%81/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    标准与认证
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../USB%E5%85%A5%E9%97%A8/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    USB入门
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../CAN%E5%85%A5%E9%97%A8/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    CAN入门
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../ENET%E5%85%A5%E9%97%A8/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    ENET入门
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../blog/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    博客
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../.." class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    About
+    
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">《电路》（邱关源·第五版）知识精讲<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<hr />
+<h2 id="1">第 1 章 电路模型和电路定律<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h3 id="11">1.1 本章导读<a class="headerlink" href="#11" title="Permanent link">&para;</a></h3>
+<p>本章建立"电路"这门课的语言体系：<strong>电流电压的参考方向、功率的正负、理想元件、两类约束（元件约束 VCR 与拓扑约束 KCL/KVL）</strong>。后续各章的一切方程都由此而来，务必把"参考方向"这一约定彻底弄清楚。</p>
+<h3 id="12">1.2 实际电路与电路模型<a class="headerlink" href="#12" title="Permanent link">&para;</a></h3>
+<p>实际器件（电池、灯泡、开关）在一定条件下可理想化为 <strong>理想电路元件</strong>，其集合即电路模型。理想化的前提是 <strong>集总假设</strong>：电路的几何尺寸远小于工作频率对应的电磁波波长，从而可忽略电磁能量沿空间的传播过程。</p>
+<p><img alt="电路模型" src="../images/ch01_model.png" /></p>
+<p><em>图 1-1　实际电路 → 理想化（集总假设）→ 由五种基本理想元件构成的电路模型</em></p>
+<p>五种基本理想元件：电阻 <span class="arithmatex">\(R\)</span>、电感 <span class="arithmatex">\(L\)</span>、电容 <span class="arithmatex">\(C\)</span>、理想电压源 <span class="arithmatex">\(u_S\)</span>、理想电流源 <span class="arithmatex">\(i_S\)</span>。</p>
+<h3 id="13">1.3 电流、电压及其参考方向<a class="headerlink" href="#13" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>电流</strong> <span class="arithmatex">\(i=\dfrac{\mathrm{d}q}{\mathrm{d}t}\)</span>，正电荷流动方向为实际方向；分析时任选一方向为 <strong>参考方向</strong>，计算结果为正说明实际方向与参考方向一致。</li>
+<li><strong>电压</strong> <span class="arithmatex">\(u=\dfrac{\mathrm{d}W}{\mathrm{d}q}\)</span>，即单位正电荷从一点移到另一点所获得/失去的能量；用"+"、"−"标出参考极性。</li>
+<li><strong>关联参考方向</strong>：电流参考方向由电压"+"极流入、"−"极流出。</li>
+</ul>
+<p><img alt="参考方向" src="../images/ch01_reference.png" /></p>
+<p><em>图 1-2　关联参考方向（左）与非关联参考方向（右）</em></p>
+<table>
+<thead>
+<tr>
+<th>参考方向</th>
+<th>功率公式</th>
+<th><span class="arithmatex">\(p&gt;0\)</span> 的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关联</td>
+<td><span class="arithmatex">\(p=ui\)</span></td>
+<td>元件吸收功率</td>
+</tr>
+<tr>
+<td>非关联</td>
+<td><span class="arithmatex">\(p=-ui\)</span></td>
+<td>元件吸收功率</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>要点</strong>：功率的正负只在"关联/非关联"确定之后才有意义；电源发出功率时 <span class="arithmatex">\(p&lt;0\)</span>（按吸收计算）。</p>
+</blockquote>
+<h3 id="14">1.4 电阻元件与伏安特性<a class="headerlink" href="#14" title="Permanent link">&para;</a></h3>
+<p>线性电阻服从欧姆定律（关联方向下）</p>
+<div class="arithmatex">\[u=Ri,\qquad i=Gu,\qquad G=\frac{1}{R}\]</div>
+<p>电阻的伏安特性是过原点的直线；理想电压源的伏安特性是 <span class="arithmatex">\(u=U_S\)</span> 的水平线（电流任意），理想电流源是 <span class="arithmatex">\(i=I_S\)</span> 的垂直线（电压任意）。</p>
+<p><img alt="伏安特性" src="../images/ch01_vcr.png" /></p>
+<p><em>图 1-3　线性电阻、理想电压源、理想电流源的伏安特性</em></p>
+<ul>
+<li>电阻始终 <strong>消耗</strong> 能量：<span class="arithmatex">\(p=Ri^2=\dfrac{u^2}{R}\ge 0\)</span>；</li>
+<li>理想电压源/电流源由外电路决定其电流/电压，可发出也可吸收功率；</li>
+<li><strong>开路</strong>：<span class="arithmatex">\(i=0\)</span>；<strong>短路</strong>：<span class="arithmatex">\(u=0\)</span>。</li>
+</ul>
+<h3 id="15">1.5 受控源<a class="headerlink" href="#15" title="Permanent link">&para;</a></h3>
+<p>受控源的电压或电流受电路中 <strong>另一处的电压或电流控制</strong> ，是"四端"元件，含控制支路与受控支路。</p>
+<p><img alt="受控源" src="../images/ch01_dependent.png" /></p>
+<p><em>图 1-4　四种线性受控源（VCVS、CCVS、VCCS、CCCS）</em></p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>名称</th>
+<th>关系式</th>
+<th>控制系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VCVS</td>
+<td>电压控制电压源</td>
+<td><span class="arithmatex">\(u_2=\mu u_1\)</span></td>
+<td><span class="arithmatex">\(\mu\)</span> 无量纲</td>
+</tr>
+<tr>
+<td>CCVS</td>
+<td>电流控制电压源</td>
+<td><span class="arithmatex">\(u_2=r i_1\)</span></td>
+<td><span class="arithmatex">\(r\)</span> 单位 Ω</td>
+</tr>
+<tr>
+<td>VCCS</td>
+<td>电压控制电流源</td>
+<td><span class="arithmatex">\(i_2=g u_1\)</span></td>
+<td><span class="arithmatex">\(g\)</span> 单位 S</td>
+</tr>
+<tr>
+<td>CCCS</td>
+<td>电流控制电流源</td>
+<td><span class="arithmatex">\(i_2=\beta i_1\)</span></td>
+<td><span class="arithmatex">\(\beta\)</span> 无量纲</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>受控源 <strong>不是独立电源</strong>：它不能单独对外提供能量，分析时不能像独立源那样"置零"。</p>
+</blockquote>
+<h3 id="16">1.6 基尔霍夫定律<a class="headerlink" href="#16" title="Permanent link">&para;</a></h3>
+<p><strong>KCL（电流定律）</strong>：对任一结点（或任一闭合面），流入电流的代数和为零，<span class="arithmatex">\(\sum i=0\)</span>。它是 <strong>电荷守恒</strong> 的体现，与元件性质无关。</p>
+<p><strong>KVL（电压定律）</strong>：沿任一闭合回路，各支路电压的代数和为零，<span class="arithmatex">\(\sum u=0\)</span>。它是 <strong>能量守恒（电场力做功与路径无关）</strong> 的体现。</p>
+<p><img alt="KCL与KVL" src="../images/ch01_kcl_kvl.png" /></p>
+<p><em>图 1-5　KCL 的结点形式与 KVL 的回路形式</em></p>
+<p>列方程步骤：</p>
+<ol>
+<li>标出各支路电流的参考方向、各元件电压的参考极性；</li>
+<li>对 <span class="arithmatex">\(n\)</span> 个结点中的 <span class="arithmatex">\(n-1\)</span> 个独立结点列 KCL；</li>
+<li>对 <span class="arithmatex">\(b-n+1\)</span> 个独立回路列 KVL；</li>
+<li>补充元件 VCR，联立求解。</li>
+</ol>
+<blockquote>
+<p><strong>易错点</strong>：KCL/KVL 中的正负号取决于"流入/流出"，"绕行方向与电压降方向是否一致"，必须与参考方向配套使用。</p>
+</blockquote>
+<hr />
+<h2 id="2">第 2 章 电阻电路的等效变换<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 本章导读<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<p>"等效"是电路分析最核心的化简思想：<strong>对外端口伏安关系相同</strong> 的两个一端口网络互为等效（对内不等效）。本章掌握串并联、Y-Δ 变换、电源等效变换，为第 3、4 章做准备。</p>
+<h3 id="22">2.2 电阻的串联与并联<a class="headerlink" href="#22" title="Permanent link">&para;</a></h3>
+<p><img alt="串并联等效" src="../images/ch02_series_parallel.png" /></p>
+<p><em>图 2-1　电阻串联（分压）与并联（分流）及其等效电阻</em></p>
+<p>串联：<span class="arithmatex">\(R_{eq}=R_1+R_2\)</span>，各电阻电流相同，电压按阻值正比分配</p>
+<div class="arithmatex">\[u_k=\frac{R_k}{\sum R}\,u\]</div>
+<p>并联：<span class="arithmatex">\(G_{eq}=G_1+G_2\)</span>，各电阻电压相同，电流按电导正比分配</p>
+<div class="arithmatex">\[i_k=\frac{G_k}{\sum G}\,i=\frac{R_{\text{总}}}{R_k}i\]</div>
+<p>两个电阻并联的常用式：<span class="arithmatex">\(R_{eq}=\dfrac{R_1R_2}{R_1+R_2}\)</span>。</p>
+<h3 id="23-y-">2.3 Y-Δ 等效变换<a class="headerlink" href="#23-y-" title="Permanent link">&para;</a></h3>
+<p>桥式电路中常出现既非串联也非并联的三角形（Δ）或星形（Y）结构，需用 Y-Δ 变换化简。</p>
+<p><img alt="Y-Δ变换" src="../images/ch02_y_delta.png" /></p>
+<p><em>图 2-2　Δ 形与 Y 形连接的等效互换</em></p>
+<p>若 Δ→Y（对称情形 <span class="arithmatex">\(R_{12}=R_{23}=R_{31}=R_\Delta\)</span>）：<span class="arithmatex">\(R_Y=\dfrac{R_\Delta}{3}\)</span>；反之 <span class="arithmatex">\(R_\Delta=3R_Y\)</span>。</p>
+<p>一般式：</p>
+<div class="arithmatex">\[R_1=\frac{R_{12}R_{31}}{R_{12}+R_{23}+R_{31}},\qquad
+R_{12}=\frac{R_1R_2+R_2R_3+R_3R_1}{R_3}\]</div>
+<blockquote>
+<p><strong>记忆技巧</strong>：Y 形电阻 = 相邻两 Δ 电阻之积 ÷ Δ 三电阻之和。</p>
+</blockquote>
+<h3 id="24">2.4 电源的等效变换<a class="headerlink" href="#24" title="Permanent link">&para;</a></h3>
+<p>实际电压源（<span class="arithmatex">\(u_S\)</span> 与 <span class="arithmatex">\(R\)</span> 串联）与实际电流源（<span class="arithmatex">\(i_S\)</span> 与 <span class="arithmatex">\(R\)</span> 并联）可互相等效，条件是</p>
+<div class="arithmatex">\[u_S=i_SR,\qquad R\text{ 不变}\]</div>
+<p><img alt="电源等效变换" src="../images/ch02_source_transform.png" /></p>
+<p><em>图 2-3　实际电压源模型与实际电流源模型的等效互换</em></p>
+<p>注意：</p>
+<ul>
+<li>变换是 <strong>对外电路</strong> 等效，内部功率并不相同；</li>
+<li>理想电压源（<span class="arithmatex">\(R=0\)</span>）与理想电流源（<span class="arithmatex">\(R=\infty\)</span>）不能互相变换；</li>
+<li>变换时 <strong>电压源的极性与电流源的方向要对应</strong> （电流从电压源"+"端流出）。</li>
+</ul>
+<h3 id="25">2.5 输入电阻<a class="headerlink" href="#25" title="Permanent link">&para;</a></h3>
+<p>对不含独立源的一端口网络，输入电阻</p>
+<div class="arithmatex">\[R_{in}=\frac{u}{i}\]</div>
+<p>求法：在端口加电压源 <span class="arithmatex">\(u\)</span>（或电流源 <span class="arithmatex">\(i\)</span>），求端口电流（或电压）后相除；含受控源时必须用此法（外施电源法），不能用串并联直接化简。</p>
+<blockquote>
+<p><strong>要点</strong>：含受控源的一端口，其输入电阻可能为负值（说明该网络对外呈现"负电阻"特性，如放大器输入端）。</p>
+</blockquote>
+<hr />
+<h2 id="3">第 3 章 电阻电路的一般分析<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 本章导读<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p>本章把"列方程求解"系统化：<strong>支路电流法 → 网孔（回路）电流法 → 结点电压法</strong>。核心是"独立方程数"与"如何选独立变量"，最终形成形如 <span class="arithmatex">\(\mathbf{A}\mathbf{i}=0\)</span>、<span class="arithmatex">\(\mathbf{G}_n\mathbf{u}_n=\mathbf{i}_{Sn}\)</span> 的标准形式。</p>
+<h3 id="32">3.2 电路的图（拓扑基础）<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p>把每个元件抽象为一条 <strong>支路</strong>、联接点为 <strong>结点</strong>，并标出支路电流的参考方向，得到 <strong>有向图</strong> <span class="arithmatex">\(G\)</span>。</p>
+<ul>
+<li><strong>树</strong> <span class="arithmatex">\(T\)</span>：连通、包含全部结点、不含闭合路径的子图，树支数为 <span class="arithmatex">\(n-1\)</span>；</li>
+<li><strong>连支</strong>：属于图而不属于树的支路，数目为 <span class="arithmatex">\(b-(n-1)\)</span>；</li>
+<li><strong>基本回路</strong>：一条连支 + 树上唯一路径构成的单连支回路，共 <span class="arithmatex">\(b-n+1\)</span> 个，彼此独立。</li>
+</ul>
+<p><img alt="图与树" src="../images/ch03_graph.png" /></p>
+<p><em>图 3-1　有向图、树支与连支、基本回路</em></p>
+<p>独立方程数结论：</p>
+<table>
+<thead>
+<tr>
+<th>方程类型</th>
+<th>独立方程数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KCL（结点）</td>
+<td><span class="arithmatex">\(n-1\)</span></td>
+</tr>
+<tr>
+<td>KVL（回路）</td>
+<td><span class="arithmatex">\(b-n+1\)</span></td>
+</tr>
+<tr>
+<td>合计</td>
+<td><span class="arithmatex">\(b\)</span>（等于支路数）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33">3.3 三种系统分析方法<a class="headerlink" href="#33" title="Permanent link">&para;</a></h3>
+<p><img alt="三种方法对比" src="../images/ch03_methods.png" /></p>
+<p><em>图 3-2　支路电流法、回路电流法、结点电压法的对比</em></p>
+<p><strong>（1）支路电流法</strong>：以 <span class="arithmatex">\(b\)</span> 个支路电流为未知量，列 <span class="arithmatex">\(n-1\)</span> 个 KCL 与 <span class="arithmatex">\(b-n+1\)</span> 个 KVL。方程多、直观，适合手算小电路。</p>
+<p><strong>（2）网孔（回路）电流法</strong>：以 <span class="arithmatex">\(b-n+1\)</span> 个回路电流为未知量，自动满足 KCL。标准形式</p>
+<div class="arithmatex">\[\mathbf{R}_l\mathbf{i}_l=\mathbf{u}_{Sl}\]</div>
+<p>自阻恒正、互阻在回路电流同向通过公共支路时取正；含电流源支路时可选其所在回路电流为已知量（减少未知量）。</p>
+<p><strong>（3）结点电压法</strong>：以 <span class="arithmatex">\(n-1\)</span> 个结点电压为未知量，自动满足 KVL。标准形式</p>
+<div class="arithmatex">\[\mathbf{G}_n\mathbf{u}_n=\mathbf{i}_{Sn}\]</div>
+<p>其中 <span class="arithmatex">\(G_{ii}\)</span> 为自导（恒正）、<span class="arithmatex">\(G_{ij}\)</span> 为互导（恒负）；与电流源并联的电阻可并入自导，与电压源串联的电阻可先做电源等效变换。</p>
+<blockquote>
+<p><strong>工程习惯</strong>：结点数少时优先用结点法；含多个电压源时用回路法更方便；含无伴电压源（理想电压源）时，结点法需引入"超结点"或改用回路法。</p>
+</blockquote>
+<h3 id="34">3.4 方法选择速查<a class="headerlink" href="#34" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>电路特点</th>
+<th>推荐方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>支路少、结构简单</td>
+<td>支路电流法</td>
+</tr>
+<tr>
+<td>网孔少、含电流源</td>
+<td>网孔/回路电流法</td>
+</tr>
+<tr>
+<td>结点少、含多个电压源</td>
+<td>结点电压法</td>
+</tr>
+<tr>
+<td>只求某一支路量</td>
+<td>戴维宁定理 + 单回路（第 4 章）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4">第 4 章 电路定理<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="41">4.1 本章导读<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
+<p>电路定理是"少算多得"的工具： <strong>叠加定理</strong> 处理多电源，<strong>戴维宁/诺顿定理</strong> 把复杂一端口化简为两个元件，<strong>最大功率传输</strong> 解决匹配问题。它们都只适用于 <strong>线性</strong> 电路。</p>
+<h3 id="42">4.2 叠加定理<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<p>线性电路中，任一支路的电流（电压）等于各个独立源单独作用时在该支路产生的电流（电压）之代数和。</p>
+<p><img alt="叠加定理" src="../images/ch04_superposition.png" /></p>
+<p><em>图 4-1　两电源共同作用 = 各自单独作用结果的叠加</em></p>
+<p>使用要点：</p>
+<ul>
+<li><strong>一个电源作用时，其余独立源置零</strong>：电压源短路、电流源开路；<strong>受控源必须保留</strong>（不能置零）；</li>
+<li>功率 <strong>不能</strong> 叠加（<span class="arithmatex">\(p\)</span> 与 <span class="arithmatex">\(i^2\)</span> 成正比，是非线性关系）；</li>
+<li>叠加时须注意各分量的 <strong>参考方向</strong>，同向取"+"、反向取"−"。</li>
+</ul>
+<h3 id="43">4.3 替代定理<a class="headerlink" href="#43" title="Permanent link">&para;</a></h3>
+<p>若已知某支路电压 <span class="arithmatex">\(u_k\)</span>（或电流 <span class="arithmatex">\(i_k\)</span>），可用电压为 <span class="arithmatex">\(u_k\)</span> 的电压源（或电流为 <span class="arithmatex">\(i_k\)</span> 的电流源）替代该支路，电路其余部分的所有电压、电流不变。</p>
+<blockquote>
+<p>替代定理对 <strong>非线性</strong> 电路同样成立，是推导戴维宁定理与建立非线性电路分析法的基础。</p>
+</blockquote>
+<h3 id="44">4.4 戴维宁定理与诺顿定理<a class="headerlink" href="#44" title="Permanent link">&para;</a></h3>
+<p>任何一个 <strong>线性含源一端口</strong> 网络，对外电路而言，都可等效为一个电压源与电阻串联（戴维宁）或一个电流源与电阻并联（诺顿）。</p>
+<p><img alt="戴维宁与诺顿等效" src="../images/ch04_thevenin.png" /></p>
+<p><em>图 4-2　线性含源一端口的戴维宁等效与诺顿等效</em></p>
+<div class="arithmatex">\[u=U_{oc}-R_{eq}i,\qquad U_{oc}=I_{sc}R_{eq}\]</div>
+<p>求 <span class="arithmatex">\(U_{oc}\)</span>：端口开路时的开路电压；求 <span class="arithmatex">\(R_{eq}\)</span>：独立源全部置零后的等效电阻（含受控源时用外施电源法 <span class="arithmatex">\(R_{eq}=u/i\)</span>）。</p>
+<blockquote>
+<p><strong>易错点</strong>：<span class="arithmatex">\(R_{eq}\)</span> 是"从端口看进去"的等效电阻，不是负载电阻；求 <span class="arithmatex">\(U_{oc}\)</span> 时端口必须 <strong>开路</strong>，不能用负载上的电压。</p>
+</blockquote>
+<h3 id="45">4.5 最大功率传输定理<a class="headerlink" href="#45" title="Permanent link">&para;</a></h3>
+<p>当负载 <span class="arithmatex">\(R_L\)</span> 可变时，<span class="arithmatex">\(R_L=R_{eq}\)</span> 可获得最大功率：</p>
+<div class="arithmatex">\[P_{max}=\frac{U_{oc}^2}{4R_{eq}}\]</div>
+<p><img alt="最大功率传输" src="../images/ch04_pmax.png" /></p>
+<p><em>图 4-3　负载功率随 <span class="arithmatex">\(R_L\)</span> 的变化，<span class="arithmatex">\(R_L=R_{eq}\)</span> 时达到最大</em></p>
+<p>此时传输效率仅 50%（<span class="arithmatex">\(R_{eq}\)</span> 上消耗同样多的功率），故功率电子学中"匹配"与"高效率"往往矛盾。</p>
+<h3 id="46">4.6 互易定理与特勒根定理<a class="headerlink" href="#46" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>互易定理</strong>：仅由线性电阻（无受控源）构成的网络，激励与响应的位置互换后比值不变，是二端口互易参数（<span class="arithmatex">\(Z_{12}=Z_{21}\)</span> 等）的根据。</li>
+<li><strong>特勒根定理</strong>：<span class="arithmatex">\(\sum u_k i_k=0\)</span>（功率守恒）与"似功率"形式，对任意网络（含非线性）成立。</li>
+</ul>
+<hr />
+<h2 id="5">第 5 章 含有运算放大器的电阻电路<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<h3 id="51">5.1 本章导读<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
+<p>运算放大器是"高增益电压放大器"的理想化模型。本章只需掌握 <strong>虚短、虚断</strong> 两条法则，就能迅速写出各类运算电路的输入输出关系。</p>
+<h3 id="52">5.2 运算放大器的电路模型<a class="headerlink" href="#52" title="Permanent link">&para;</a></h3>
+<p>理想运放：输入电阻 <span class="arithmatex">\(\to\infty\)</span>、输出电阻 <span class="arithmatex">\(\to 0\)</span>、开环电压增益 <span class="arithmatex">\(A\to\infty\)</span>；输出电压 <span class="arithmatex">\(u_o=A(u_+-u_-)\)</span>，受电源电压限制而饱和。</p>
+<p><img alt="运放符号与转移特性" src="../images/ch05_opamp.png" /></p>
+<p><em>图 5-1　运放符号与转移特性（线性区与饱和区）</em></p>
+<ul>
+<li><strong>虚短</strong>：负反馈且工作在线性区时，<span class="arithmatex">\(u_+=u_-\)</span>（若同相端接地则 <span class="arithmatex">\(u_-=0\)</span>，称"虚地"）；</li>
+<li><strong>虚断</strong>：输入电阻无穷大，<span class="arithmatex">\(i_+=i_-=0\)</span>。</li>
+</ul>
+<h3 id="53">5.3 反相比例器<a class="headerlink" href="#53" title="Permanent link">&para;</a></h3>
+<p><img alt="反相比例器" src="../images/ch05_inverting.png" /></p>
+<p><em>图 5-2　反相比例器及其"虚地"分析</em></p>
+<p>由虚地 <span class="arithmatex">\(u_-=0\)</span>、虚断 <span class="arithmatex">\(i_-=0\)</span> 得 <span class="arithmatex">\(i_1=i_f\)</span>，即 <span class="arithmatex">\(\dfrac{u_i}{R_1}=-\dfrac{u_o}{R_f}\)</span>：</p>
+<div class="arithmatex">\[u_o=-\frac{R_f}{R_1}u_i\]</div>
+<p>负号表示反相；输入电阻为 <span class="arithmatex">\(R_1\)</span>，输出电阻近似为 0。</p>
+<h3 id="54">5.4 加法器、跟随器与其它运算电路<a class="headerlink" href="#54" title="Permanent link">&para;</a></h3>
+<p><img alt="加法器与跟随器" src="../images/ch05_ops.png" /></p>
+<p><em>图 5-3　反相加法器与电压跟随器</em></p>
+<p>反相加法器（各输入经 <span class="arithmatex">\(R_k\)</span> 接虚地点）：</p>
+<div class="arithmatex">\[u_o=-R_f\left(\frac{u_1}{R_1}+\frac{u_2}{R_2}+\frac{u_3}{R_3}\right)\]</div>
+<p>电压跟随器：<span class="arithmatex">\(u_o=u_i\)</span>，输入电阻极大、输出电阻极小，常用作 <strong>隔离/缓冲</strong> 级。</p>
+<p>其它常用结论：</p>
+<table>
+<thead>
+<tr>
+<th>电路</th>
+<th>关系式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>同相比例器</td>
+<td><span class="arithmatex">\(u_o=\left(1+\dfrac{R_f}{R_1}\right)u_i\)</span></td>
+</tr>
+<tr>
+<td>减法器</td>
+<td><span class="arithmatex">\(u_o=\dfrac{R_f}{R_1}(u_2-u_1)\)</span>（电阻对称时）</td>
+</tr>
+<tr>
+<td>积分器</td>
+<td><span class="arithmatex">\(u_o=-\dfrac{1}{R C}\displaystyle\int u_i\,\mathrm{d}t\)</span></td>
+</tr>
+<tr>
+<td>微分器</td>
+<td><span class="arithmatex">\(u_o=-RC\dfrac{\mathrm{d}u_i}{\mathrm{d}t}\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>要点</strong>：含运放的电路分析步骤——① 判断是否负反馈（线性区）；② 用虚短、虚断列结点方程；③ 解出 <span class="arithmatex">\(u_o\)</span> 与输入的关系。若运放工作在饱和区，则虚短不成立，只能用 <span class="arithmatex">\(u_o=\pm U_{sat}\)</span> 判断。</p>
+</blockquote>
+<hr />
+<h2 id="6">第 6 章 储能元件<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<h3 id="61">6.1 本章导读<a class="headerlink" href="#61" title="Permanent link">&para;</a></h3>
+<p>电容与电感是 <strong>动态元件</strong>，其电压电流关系是微分（积分）关系，因而能"记忆"过去的激励，是第 7 章过渡过程产生的根本原因。</p>
+<h3 id="62">6.2 电容元件<a class="headerlink" href="#62" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[q=Cu,\qquad i=C\frac{\mathrm{d}u}{\mathrm{d}t},\qquad u(t)=u(t_0)+\frac{1}{C}\int_{t_0}^{t}i\,\mathrm{d}\xi\]</div>
+<p>储能：<span class="arithmatex">\(W_C=\dfrac{1}{2}Cu^2=\dfrac{q^2}{2C}\ge 0\)</span>。</p>
+<p><img alt="电容与电感的VCR" src="../images/ch06_vcr.png" /></p>
+<p><em>图 6-1　电容电压连续而电流可以跃变；电感电流连续而电压可以跃变</em></p>
+<p>关键性质：</p>
+<ul>
+<li><strong>电压不能跃变</strong>（否则需无限大电流）；</li>
+<li>直流稳态下 <span class="arithmatex">\(i=C\frac{\mathrm{d}u}{\mathrm{d}t}=0\)</span>，电容相当于 <strong>开路</strong>；</li>
+<li>无源、储能、不耗能。</li>
+</ul>
+<h3 id="63">6.3 电感元件<a class="headerlink" href="#63" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[\psi=Li,\qquad u=L\frac{\mathrm{d}i}{\mathrm{d}t},\qquad i(t)=i(t_0)+\frac{1}{L}\int_{t_0}^{t}u\,\mathrm{d}\xi\]</div>
+<p>储能：<span class="arithmatex">\(W_L=\dfrac{1}{2}Li^2=\dfrac{\psi^2}{2L}\ge 0\)</span>。</p>
+<ul>
+<li><strong>电流不能跃变</strong>（否则需无限大电压）；</li>
+<li>直流稳态下 <span class="arithmatex">\(u=L\frac{\mathrm{d}i}{\mathrm{d}t}=0\)</span>，电感相当于 <strong>短路</strong>。</li>
+</ul>
+<p><img alt="q-u与ψ-i特性" src="../images/ch06_characteristic.png" /></p>
+<p><em>图 6-2　电容的 <span class="arithmatex">\(q\)</span>–<span class="arithmatex">\(u\)</span> 特性与电感的 <span class="arithmatex">\(\psi\)</span>–<span class="arithmatex">\(i\)</span> 特性（均为过原点的直线）</em></p>
+<h3 id="64">6.4 电容、电感的串并联<a class="headerlink" href="#64" title="Permanent link">&para;</a></h3>
+<p><img alt="储能元件串并联" src="../images/ch06_series.png" /></p>
+<p><em>图 6-3　电容串联、电感串联、电容并联的等效</em></p>
+<table>
+<thead>
+<tr>
+<th>连接方式</th>
+<th>等效公式</th>
+<th>类比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电容串联</td>
+<td><span class="arithmatex">\(\dfrac{1}{C_{eq}}=\sum\dfrac{1}{C_k}\)</span></td>
+<td>与电阻并联相同</td>
+</tr>
+<tr>
+<td>电容并联</td>
+<td><span class="arithmatex">\(C_{eq}=\sum C_k\)</span></td>
+<td>与电阻串联相同</td>
+</tr>
+<tr>
+<td>电感串联（无互感）</td>
+<td><span class="arithmatex">\(L_{eq}=\sum L_k\)</span></td>
+<td>与电阻串联相同</td>
+</tr>
+<tr>
+<td>电感并联（无互感）</td>
+<td><span class="arithmatex">\(\dfrac{1}{L_{eq}}=\sum\dfrac{1}{L_k}\)</span></td>
+<td>与电阻并联相同</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>易错点</strong>：电容串并联公式与电阻"相反"，考试中极易混淆；串联电容承受电压按电容值 <strong>反比</strong> 分配。</p>
+</blockquote>
+<h3 id="65">6.5 本章小结<a class="headerlink" href="#65" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>元件</th>
+<th>VCR</th>
+<th>储能</th>
+<th>直流稳态</th>
+<th>跃变限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电容</td>
+<td><span class="arithmatex">\(i=C\dfrac{\mathrm{d}u}{\mathrm{d}t}\)</span></td>
+<td><span class="arithmatex">\(\frac12Cu^2\)</span></td>
+<td>开路</td>
+<td><span class="arithmatex">\(u_C\)</span> 连续</td>
+</tr>
+<tr>
+<td>电感</td>
+<td><span class="arithmatex">\(u=L\dfrac{\mathrm{d}i}{\mathrm{d}t}\)</span></td>
+<td><span class="arithmatex">\(\frac12Li^2\)</span></td>
+<td>短路</td>
+<td><span class="arithmatex">\(i_L\)</span> 连续</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7">第 7 章 一阶电路和二阶电路的时域分析<a class="headerlink" href="#7" title="Permanent link">&para;</a></h2>
+<h3 id="71">7.1 本章导读<a class="headerlink" href="#71" title="Permanent link">&para;</a></h3>
+<p>动态电路因含储能元件而出现 <strong>过渡过程</strong>。一阶电路（RC、RL）用三要素法即可快速求解；二阶电路（RLC）的响应形式取决于特征根，需区分过阻尼、临界阻尼、欠阻尼与无阻尼。</p>
+<h3 id="72">7.2 换路与初始条件<a class="headerlink" href="#72" title="Permanent link">&para;</a></h3>
+<p><strong>换路定则</strong>：若电容电流、电感电压为有限值，则</p>
+<div class="arithmatex">\[u_C(0_+)=u_C(0_-),\qquad i_L(0_+)=i_L(0_-)\]</div>
+<p><img alt="RC一阶电路与换路" src="../images/ch07_dynamic.png" /></p>
+<p><em>图 7-1　RC 一阶电路：开关在 <span class="arithmatex">\(t=0\)</span> 动作，<span class="arithmatex">\(u_C\)</span> 从初始值按指数规律趋向稳态</em></p>
+<p>求初始值的步骤：</p>
+<ol>
+<li>由 <span class="arithmatex">\(t=0_-\)</span> 电路（直流稳态：电容开路、电感短路）求 <span class="arithmatex">\(u_C(0_-)\)</span>、<span class="arithmatex">\(i_L(0_-)\)</span>；</li>
+<li>用换路定则得 <span class="arithmatex">\(u_C(0_+)\)</span>、<span class="arithmatex">\(i_L(0_+)\)</span>；</li>
+<li>画出 <span class="arithmatex">\(t=0_+\)</span> 等效电路（电容用电压源 <span class="arithmatex">\(u_C(0_+)\)</span> 替代、电感用电流源 <span class="arithmatex">\(i_L(0_+)\)</span> 替代），求其它量的初始值。</li>
+</ol>
+<h3 id="73">7.3 一阶电路的三种响应<a class="headerlink" href="#73" title="Permanent link">&para;</a></h3>
+<p><img alt="一阶电路三种响应" src="../images/ch07_three_response.png" /></p>
+<p><em>图 7-2　零输入响应、零状态响应与全响应</em></p>
+<table>
+<thead>
+<tr>
+<th>响应</th>
+<th>定义</th>
+<th>表达式（RC 电路）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零输入响应</td>
+<td>无外加激励，仅由初始储能引起</td>
+<td><span class="arithmatex">\(u_C=U_0e^{-t/\tau}\)</span></td>
+</tr>
+<tr>
+<td>零状态响应</td>
+<td>初始储能为零，仅由外加激励引起</td>
+<td><span class="arithmatex">\(u_C=U_S(1-e^{-t/\tau})\)</span></td>
+</tr>
+<tr>
+<td>全响应</td>
+<td>二者叠加</td>
+<td><span class="arithmatex">\(u_C=U_S+(U_0-U_S)e^{-t/\tau}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>时间常数：<span class="arithmatex">\(\tau=RC\)</span>（RC 电路）或 <span class="arithmatex">\(\tau=L/R\)</span>（RL 电路），<span class="arithmatex">\(\tau\)</span> 越小过渡过程越快，工程上认为 <span class="arithmatex">\((3\sim5)\tau\)</span> 后过程结束。</p>
+<p>全响应还可分解为 <strong>稳态分量 + 暂态分量</strong> ：</p>
+<div class="arithmatex">\[u_C=\underbrace{U_S}_{\text{强制分量}}+\underbrace{(U_0-U_S)e^{-t/\tau}}_{\text{自由分量}}\]</div>
+<h3 id="74">7.4 三要素法<a class="headerlink" href="#74" title="Permanent link">&para;</a></h3>
+<p>对任何一阶电路，只要求出三个要素即可写出响应：</p>
+<div class="arithmatex">\[f(t)=f(\infty)+\left[f(0_+)-f(\infty)\right]e^{-t/\tau}\qquad(t\ge 0)\]</div>
+<p><img alt="三要素法" src="../images/ch07_san_yaosu.png" /></p>
+<p><em>图 7-3　三要素法的几何意义：初始值、稳态值与时间常数</em></p>
+<p>三要素的求法：</p>
+<ul>
+<li><span class="arithmatex">\(f(0_+)\)</span>：由换路定则与 <span class="arithmatex">\(0_+\)</span> 等效电路求；</li>
+<li><span class="arithmatex">\(f(\infty)\)</span>：由换路后的直流稳态电路（电容开路、电感短路）求；</li>
+<li><span class="arithmatex">\(\tau\)</span>：把储能元件以外的一端口网络化为等效电阻 <span class="arithmatex">\(R_{eq}\)</span>，<span class="arithmatex">\(\tau=R_{eq}C\)</span> 或 <span class="arithmatex">\(\tau=L/R_{eq}\)</span>。</li>
+</ul>
+<h3 id="75">7.5 阶跃响应与冲激响应<a class="headerlink" href="#75" title="Permanent link">&para;</a></h3>
+<p><img alt="阶跃与冲激函数" src="../images/ch07_step_impulse.png" /></p>
+<p><em>图 7-4　单位阶跃函数 <span class="arithmatex">\(\varepsilon(t)\)</span> 与单位冲激函数 <span class="arithmatex">\(\delta(t)\)</span></em></p>
+<ul>
+<li>单位阶跃响应 <span class="arithmatex">\(s(t)\)</span> 是一阶电路在 <span class="arithmatex">\(\varepsilon(t)\)</span> 作用下的零状态响应；</li>
+<li>单位冲激响应 <span class="arithmatex">\(h(t)\)</span> 是 <span class="arithmatex">\(\delta(t)\)</span> 作用下的零状态响应，且 <span class="arithmatex">\(h(t)=\dfrac{\mathrm{d}s(t)}{\mathrm{d}t}\)</span>；</li>
+<li>线性时不变电路的任意零状态响应可由 <strong>卷积</strong> 求得：<span class="arithmatex">\(y(t)=h(t)*e(t)\)</span>。</li>
+</ul>
+<h3 id="76">7.6 二阶电路<a class="headerlink" href="#76" title="Permanent link">&para;</a></h3>
+<p>RLC 串联电路的零输入响应满足</p>
+<div class="arithmatex">\[LC\frac{\mathrm{d}^2u_C}{\mathrm{d}t^2}+RC\frac{\mathrm{d}u_C}{\mathrm{d}t}+u_C=0\]</div>
+<p>特征方程 <span class="arithmatex">\(LCp^2+RCp+1=0\)</span> 的根决定响应形式。</p>
+<p><img alt="二阶电路四种情况" src="../images/ch07_second_order.png" /></p>
+<p><em>图 7-5　二阶电路的过阻尼、临界阻尼、欠阻尼与无阻尼响应</em></p>
+<table>
+<thead>
+<tr>
+<th>判别式</th>
+<th>特征根</th>
+<th>响应形式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(R&gt;2\sqrt{L/C}\)</span></td>
+<td>两个不等负实根</td>
+<td>过阻尼：单调衰减，非振荡</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(R=2\sqrt{L/C}\)</span></td>
+<td>二重负实根</td>
+<td>临界阻尼：最快的非振荡衰减</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(R&lt;2\sqrt{L/C}\)</span></td>
+<td>共轭复根（实部&lt;0）</td>
+<td>欠阻尼：衰减振荡</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(R=0\)</span></td>
+<td>纯虚根</td>
+<td>无阻尼：等幅振荡</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>要点</strong>：二阶电路不必死记通解，实际解题常利用 <span class="arithmatex">\(u_C(0_+)\)</span>、<span class="arithmatex">\(\dfrac{\mathrm{d}u_C}{\mathrm{d}t}\Big|_{0_+}=\dfrac{i_L(0_+)}{C}\)</span> 与稳态值定系数；欠阻尼时衰减快慢由 <span class="arithmatex">\(\delta=R/2L\)</span> 决定，振荡频率由 <span class="arithmatex">\(\omega_d=\sqrt{\omega_0^2-\delta^2}\)</span> 决定。</p>
+</blockquote>
+<hr />
+<h2 id="8">第 8 章 相量法<a class="headerlink" href="#8" title="Permanent link">&para;</a></h2>
+<h3 id="81">8.1 本章导读<a class="headerlink" href="#81" title="Permanent link">&para;</a></h3>
+<p>正弦稳态分析的关键是"<strong>把微分方程变成复数代数方程</strong>"。相量法用复数表示正弦量，使 R、L、C 的 VCR 统一为 <span class="arithmatex">\(U=ZI\)</span> 的形式。</p>
+<h3 id="82">8.2 复数与旋转因子<a class="headerlink" href="#82" title="Permanent link">&para;</a></h3>
+<p>复数 <span class="arithmatex">\(A=a+jb=|A|e^{j\theta}=|A|\angle\theta\)</span>。乘以 <span class="arithmatex">\(e^{j\theta}\)</span> 相当于在复平面上 <strong>逆时针旋转</strong>  <span class="arithmatex">\(\theta\)</span>：</p>
+<div class="arithmatex">\[e^{j90^\circ}=j,\qquad e^{-j90^\circ}=-j,\qquad e^{\pm j180^\circ}=-1\]</div>
+<blockquote>
+<p>这就是"电感电压超前电流 <span class="arithmatex">\(90^\circ\)</span>"在运算中表现为乘 <span class="arithmatex">\(j\)</span>、电容滞后表现为除以 <span class="arithmatex">\(j\)</span> 的原因。</p>
+</blockquote>
+<h3 id="83">8.3 正弦量的三要素<a class="headerlink" href="#83" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[i(t)=I_m\cos(\omega t+\psi_i)\]</div>
+<ul>
+<li>幅值 <span class="arithmatex">\(I_m\)</span>、角频率 <span class="arithmatex">\(\omega=2\pi f=\dfrac{2\pi}{T}\)</span>、初相位 <span class="arithmatex">\(\psi_i\)</span>；</li>
+<li>有效值 <span class="arithmatex">\(I=\dfrac{I_m}{\sqrt2}\)</span>（按热效应等效定义）；</li>
+<li><strong>相位差</strong> <span class="arithmatex">\(\varphi=\psi_u-\psi_i\)</span>：<span class="arithmatex">\(\varphi&gt;0\)</span> 称 <span class="arithmatex">\(u\)</span> 超前 <span class="arithmatex">\(i\)</span>，<span class="arithmatex">\(\varphi&lt;0\)</span> 称滞后。</li>
+</ul>
+<p><img alt="正弦量与相量" src="../images/ch08_sine.png" /></p>
+<p><em>图 8-1　正弦量的波形（三要素）与对应的旋转相量</em></p>
+<h3 id="84">8.4 相量表示与相量法<a class="headerlink" href="#84" title="Permanent link">&para;</a></h3>
+<p>正弦量与其相量一一对应（同频率下）：</p>
+<div class="arithmatex">\[i(t)=I_m\cos(\omega t+\psi_i)\;\Longleftrightarrow\;\dot{I}=I\angle\psi_i\]</div>
+<p>相量法步骤：</p>
+<ol>
+<li>把正弦激励写成相量（有效值相量）；</li>
+<li>把元件用 <strong>复阻抗</strong> 表示，画出相量模型（拓扑结构与原电路相同）；</li>
+<li>用 KCL、KVL、结点法、回路法、戴维宁定理等 <strong>直流电路的全部方法</strong> 求解（只是运算在复数域）；</li>
+<li>把结果相量反变换为时域正弦量。</li>
+</ol>
+<blockquote>
+<p><strong>注意</strong>：不同频率的正弦量不能画在同一相量图上，也不能相加减。</p>
+</blockquote>
+<h3 id="85-rlc">8.5 R、L、C 的相量关系<a class="headerlink" href="#85-rlc" title="Permanent link">&para;</a></h3>
+<p><img alt="RLC的相量关系" src="../images/ch08_rlc_phasor.png" /></p>
+<p><em>图 8-2　电阻、电感、电容的电压电流相量关系</em></p>
+<table>
+<thead>
+<tr>
+<th>元件</th>
+<th>时域关系</th>
+<th>相量关系</th>
+<th>复阻抗</th>
+<th>相位关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电阻</td>
+<td><span class="arithmatex">\(u=Ri\)</span></td>
+<td><span class="arithmatex">\(\dot{U}=R\dot{I}\)</span></td>
+<td><span class="arithmatex">\(R\)</span></td>
+<td>同相</td>
+</tr>
+<tr>
+<td>电感</td>
+<td><span class="arithmatex">\(u=L\dfrac{\mathrm{d}i}{\mathrm{d}t}\)</span></td>
+<td><span class="arithmatex">\(\dot{U}=j\omega L\dot{I}\)</span></td>
+<td><span class="arithmatex">\(j\omega L\)</span></td>
+<td><span class="arithmatex">\(u\)</span> 超前 <span class="arithmatex">\(i\)</span> <span class="arithmatex">\(90^\circ\)</span></td>
+</tr>
+<tr>
+<td>电容</td>
+<td><span class="arithmatex">\(i=C\dfrac{\mathrm{d}u}{\mathrm{d}t}\)</span></td>
+<td><span class="arithmatex">\(\dot{U}=\dfrac{\dot{I}}{j\omega C}\)</span></td>
+<td><span class="arithmatex">\(\dfrac{1}{j\omega C}\)</span></td>
+<td><span class="arithmatex">\(u\)</span> 滞后 <span class="arithmatex">\(i\)</span> <span class="arithmatex">\(90^\circ\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="86">8.6 相位关系与相量图<a class="headerlink" href="#86" title="Permanent link">&para;</a></h3>
+<p><img alt="相位关系" src="../images/ch08_phase.png" /></p>
+<p><em>图 8-3　同相、超前、正交、反相四种典型相位关系</em></p>
+<p>画相量图的一般原则：</p>
+<ul>
+<li>串联电路以 <strong>电流</strong> 为参考相量（画在水平方向）；</li>
+<li>并联电路以 <strong>电压</strong> 为参考相量；</li>
+<li>利用"平行四边形法则"或"首尾相接"合成，结合几何关系（尤其等腰、直角、等边三角形）求解。</li>
+</ul>
+<blockquote>
+<p><strong>易错点</strong>：相量是复数，但 <strong>不是正弦量</strong>，不能写成 <span class="arithmatex">\(i=\dot{I}\)</span>；相量只保留幅值与初相，丢失了 <span class="arithmatex">\(\omega t\)</span> 因子。</p>
+</blockquote>
+<hr />
+<h2 id="9">第 9 章 正弦稳态电路的分析<a class="headerlink" href="#9" title="Permanent link">&para;</a></h2>
+<h3 id="91">9.1 本章导读<a class="headerlink" href="#91" title="Permanent link">&para;</a></h3>
+<p>本章是第 8 章相量法的应用：用 <strong>复阻抗/复导纳</strong> 把正弦稳态电路化归为直流电路的计算，再讨论 <strong>功率</strong> 与 <strong>功率因数</strong>。</p>
+<h3 id="92">9.2 阻抗与导纳<a class="headerlink" href="#92" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[Z=\frac{\dot{U}}{\dot{I}}=R+jX=|Z|\angle\varphi_z,\qquad Y=\frac{1}{Z}=G+jB\]</div>
+<p><img alt="阻抗三角形与功率三角形" src="../images/ch09_triangle.png" /></p>
+<p><em>图 9-1　阻抗三角形与功率三角形（相似形，<span class="arithmatex">\(\varphi\)</span> 相同）</em></p>
+<ul>
+<li><span class="arithmatex">\(X&gt;0\)</span> 呈感性（<span class="arithmatex">\(\varphi_z&gt;0\)</span>，电压超前电流）；<span class="arithmatex">\(X&lt;0\)</span> 呈容性；<span class="arithmatex">\(X=0\)</span> 呈电阻性；</li>
+<li>串联：<span class="arithmatex">\(Z_{eq}=\sum Z_k\)</span>；并联：<span class="arithmatex">\(Y_{eq}=\sum Y_k\)</span>；</li>
+<li>相量形式的 KCL、KVL、分压分流公式与直流电路完全一致。</li>
+</ul>
+<h3 id="93">9.3 阻抗的频率特性<a class="headerlink" href="#93" title="Permanent link">&para;</a></h3>
+<p><img alt="阻抗频率特性" src="../images/ch09_freq_response.png" /></p>
+<p><em>图 9-2　RLC 串联电路的幅频与相频特性（<span class="arithmatex">\(\omega=\omega_0\)</span> 时发生谐振）</em></p>
+<div class="arithmatex">\[|Z|=\sqrt{R^2+\left(\omega L-\frac{1}{\omega C}\right)^2},\qquad
+\varphi_z=\arctan\frac{\omega L-1/(\omega C)}{R}\]</div>
+<h3 id="94">9.4 正弦稳态功率<a class="headerlink" href="#94" title="Permanent link">&para;</a></h3>
+<p>设 <span class="arithmatex">\(u=\sqrt2U\cos(\omega t+\varphi_u)\)</span>，<span class="arithmatex">\(i=\sqrt2I\cos(\omega t+\varphi_i)\)</span>，<span class="arithmatex">\(\varphi=\varphi_u-\varphi_i\)</span>：</p>
+<div class="arithmatex">\[p(t)=UI\cos\varphi\left[1+\cos2(\omega t+\varphi_u)\right]+UI\sin\varphi\sin2(\omega t+\varphi_u)\]</div>
+<p><img alt="瞬时功率波形" src="../images/ch09_power_wave.png" /></p>
+<p><em>图 9-3　感性负载的瞬时功率：平均功率 <span class="arithmatex">\(P\)</span> 与两倍频脉动分量</em></p>
+<table>
+<thead>
+<tr>
+<th>量</th>
+<th>定义</th>
+<th>单位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有功功率</td>
+<td><span class="arithmatex">\(P=UI\cos\varphi\)</span></td>
+<td>W</td>
+</tr>
+<tr>
+<td>无功功率</td>
+<td><span class="arithmatex">\(Q=UI\sin\varphi\)</span></td>
+<td>var</td>
+</tr>
+<tr>
+<td>视在功率</td>
+<td><span class="arithmatex">\(S=UI\)</span></td>
+<td>V·A</td>
+</tr>
+<tr>
+<td>复功率</td>
+<td><span class="arithmatex">\(\bar{S}=\dot{U}\dot{I}^*=P+jQ\)</span></td>
+<td>V·A</td>
+</tr>
+</tbody>
+</table>
+<p>功率守恒：<span class="arithmatex">\(P=\sum P_k\)</span>、<span class="arithmatex">\(Q=\sum Q_k\)</span>（复功率也守恒），但 <span class="arithmatex">\(S\ne\sum S_k\)</span>。</p>
+<h3 id="95">9.5 功率因数的提高<a class="headerlink" href="#95" title="Permanent link">&para;</a></h3>
+<p>工业负载多为感性，<span class="arithmatex">\(\cos\varphi\)</span> 低导致线路损耗大、设备容量利用率低。并联电容可提高功率因数（<strong>不改变负载本身的有功功率</strong>）。</p>
+<p><img alt="功率因数补偿" src="../images/ch09_pf.png" /></p>
+<p><em>图 9-4　并联电容补偿：总电流由 <span class="arithmatex">\(\dot{I}_1\)</span> 减小为 <span class="arithmatex">\(\dot{I}\)</span>，<span class="arithmatex">\(\varphi_1\to\varphi\)</span></em></p>
+<p>所需电容：</p>
+<div class="arithmatex">\[C=\frac{P}{\omega U^2}\left(\tan\varphi_1-\tan\varphi\right)\]</div>
+<blockquote>
+<p><strong>要点</strong>：并联电容后 <strong>有功功率不变</strong>，无功功率减小，总电流减小；补偿到 <span class="arithmatex">\(\cos\varphi=1\)</span> 时线路电流最小，但继续增大电容会变为容性、电流反而增大。</p>
+</blockquote>
+<h3 id="96">9.6 最大功率传输<a class="headerlink" href="#96" title="Permanent link">&para;</a></h3>
+<p>交流电路中，当 <span class="arithmatex">\(Z_L=Z_{eq}^*=R_{eq}-jX_{eq}\)</span> 时负载获得最大功率：</p>
+<div class="arithmatex">\[P_{max}=\frac{U_{oc}^2}{4R_{eq}}\]</div>
+<p>若负载阻抗模可变而阻抗角固定，则 <span class="arithmatex">\(|Z_L|=|Z_{eq}|\)</span> 时功率最大。</p>
+<hr />
+<h2 id="10">第 10 章 含有耦合电感的电路<a class="headerlink" href="#10" title="Permanent link">&para;</a></h2>
+<h3 id="101">10.1 本章导读<a class="headerlink" href="#101" title="Permanent link">&para;</a></h3>
+<p>两个线圈磁通相互交链即产生 <strong>互感</strong>。分析关键是 <strong>同名端</strong> 与互感电压的极性；理想变压器是耦合电感的极限情形，是变压、变流、变阻抗的理想模型。</p>
+<h3 id="102">10.2 互感现象与同名端<a class="headerlink" href="#102" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[\Phi_{21}=M i_1,\qquad u_{21}=\frac{\mathrm{d}\Phi_{21}}{\mathrm{d}t}=M\frac{\mathrm{d}i_1}{\mathrm{d}t}\]</div>
+<p><img alt="互感与同名端" src="../images/ch10_mutual.png" /></p>
+<p><em>图 10-1　互感磁通与同名端</em></p>
+<p><strong>同名端</strong>：当两线圈的电流同时从同名端流入时，各自产生的磁通相互 <strong>增强</strong>。同名端由线圈的绕向决定，用" * "或" · "标出。</p>
+<p>耦合电感方程（时域）：</p>
+<div class="arithmatex">\[u_1=L_1\frac{\mathrm{d}i_1}{\mathrm{d}t}\pm M\frac{\mathrm{d}i_2}{\mathrm{d}t},\qquad
+u_2=\pm M\frac{\mathrm{d}i_1}{\mathrm{d}t}+L_2\frac{\mathrm{d}i_2}{\mathrm{d}t}\]</div>
+<p>取"+"或"−"取决于电流是否同时从同名端流入。相量形式：<span class="arithmatex">\(j\omega M\)</span> 即为 <strong>互感阻抗</strong>。</p>
+<p>耦合系数：<span class="arithmatex">\(k=\dfrac{M}{\sqrt{L_1L_2}}\le1\)</span>，<span class="arithmatex">\(k=1\)</span> 为全耦合。</p>
+<h3 id="103">10.3 耦合电感的串联与并联<a class="headerlink" href="#103" title="Permanent link">&para;</a></h3>
+<p><img alt="耦合电感串联" src="../images/ch10_series.png" /></p>
+<p><em>图 10-2　顺接（同名端相连）与反接（异名端相连）</em></p>
+<div class="arithmatex">\[L_{eq}=L_1+L_2\pm2M\quad(\text{顺接取}+,\ \text{反接取}-)\]</div>
+<p>并联时：<span class="arithmatex">\(L_{eq}=\dfrac{L_1L_2-M^2}{L_1+L_2\mp2M}\)</span>。</p>
+<blockquote>
+<p><strong>实用技巧</strong>：求含耦合电感电路时，① 先标同名端；② 按"电流从同名端流入"确定互感电压极性；③ 用去耦等效（T 形去耦）把互感电路化为无互感电路再计算。</p>
+</blockquote>
+<h3 id="104">10.4 理想变压器<a class="headerlink" href="#104" title="Permanent link">&para;</a></h3>
+<p>理想变压器是 <span class="arithmatex">\(L_1,L_2,M\to\infty\)</span> 且 <span class="arithmatex">\(k=1\)</span>、无损耗的极限模型：</p>
+<div class="arithmatex">\[\frac{u_1}{u_2}=n,\qquad \frac{i_1}{i_2}=-\frac{1}{n},\qquad R_{in}=n^2R_L\]</div>
+<p><img alt="理想变压器" src="../images/ch10_ideal.png" /></p>
+<p><em>图 10-3　理想变压器的变压、变流与阻抗变换关系</em></p>
+<ul>
+<li>只传输能量，不储能、不耗能；</li>
+<li>阻抗变换 <span class="arithmatex">\(Z_{in}=n^2Z_L\)</span> 是电子电路中实现 <strong>阻抗匹配</strong> 的重要手段；</li>
+<li>与互感耦合电感不同，理想变压器的电压比与频率无关。</li>
+</ul>
+<hr />
+<h2 id="11_1">第 11 章 电路的频率响应<a class="headerlink" href="#11_1" title="Permanent link">&para;</a></h2>
+<h3 id="111">11.1 本章导读<a class="headerlink" href="#111" title="Permanent link">&para;</a></h3>
+<p>频率响应研究电路对不同频率正弦激励的稳态响应，核心工具是 <strong>网络函数</strong>，核心现象是 <strong>谐振</strong>，工程应用是 <strong>滤波器</strong>。</p>
+<h3 id="112">11.2 网络函数<a class="headerlink" href="#112" title="Permanent link">&para;</a></h3>
+<p><img alt="网络函数" src="../images/ch11_network_function.png" /></p>
+<p><em>图 11-1　网络函数的定义：响应相量与激励相量之比</em></p>
+<div class="arithmatex">\[H(j\omega)=\frac{\dot{R}}{\dot{E}}=|H(j\omega)|\angle\theta(\omega)\]</div>
+<ul>
+<li><span class="arithmatex">\(|H|\)</span> 随 <span class="arithmatex">\(\omega\)</span> 变化称 <strong>幅频特性</strong>，<span class="arithmatex">\(\theta\)</span> 随 <span class="arithmatex">\(\omega\)</span> 变化称 <strong>相频特性</strong>；</li>
+<li>按激励与响应的位置分为策动点函数（同一端口）与转移函数（不同端口）。</li>
+</ul>
+<h3 id="113">11.3 串联谐振<a class="headerlink" href="#113" title="Permanent link">&para;</a></h3>
+<p>RLC 串联电路发生谐振的条件与特征：</p>
+<div class="arithmatex">\[\omega_0=\frac{1}{\sqrt{LC}},\qquad f_0=\frac{1}{2\pi\sqrt{LC}}\]</div>
+<p>谐振时：<span class="arithmatex">\(X=0\)</span>，<span class="arithmatex">\(Z=R\)</span> 最小、电流最大 <span class="arithmatex">\(I_0=U/R\)</span>；<span class="arithmatex">\(U_L=U_C\)</span> 且相互抵消，可能出现 <strong>过电压</strong>（<span class="arithmatex">\(Q\gg1\)</span> 时 <span class="arithmatex">\(U_L=QU\)</span>）。</p>
+<p>品质因数：<span class="arithmatex">\(Q=\dfrac{\omega_0L}{R}=\dfrac{1}{R}\sqrt{\dfrac{L}{C}}\)</span>。</p>
+<p><img alt="谐振曲线" src="../images/ch11_resonance.png" /></p>
+<p><em>图 11-2　不同 <span class="arithmatex">\(Q\)</span> 值的电流谐振曲线与通频带</em></p>
+<p>通频带：<span class="arithmatex">\(\Delta\omega=\dfrac{\omega_0}{Q}\)</span>，<span class="arithmatex">\(Q\)</span> 越大选择性越好、通频带越窄。</p>
+<h3 id="114">11.4 并联谐振与滤波器<a class="headerlink" href="#114" title="Permanent link">&para;</a></h3>
+<p>并联谐振（<span class="arithmatex">\(L\)</span>、<span class="arithmatex">\(C\)</span> 并联）：<span class="arithmatex">\(\omega_0\approx\dfrac{1}{\sqrt{LC}}\)</span>，谐振时端口阻抗最大（理想情况为无穷大），总电流最小。</p>
+<p><img alt="滤波器" src="../images/ch11_filter.png" /></p>
+<p><em>图 11-3　低通、高通、带通滤波器的幅频特性（虚线为理想特性）</em></p>
+<table>
+<thead>
+<tr>
+<th>滤波器</th>
+<th>通带</th>
+<th>典型结构</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>低通</td>
+<td><span class="arithmatex">\(0\sim\omega_c\)</span></td>
+<td>RC（<span class="arithmatex">\(C\)</span> 并联输出）</td>
+</tr>
+<tr>
+<td>高通</td>
+<td><span class="arithmatex">\(\omega_c\sim\infty\)</span></td>
+<td>CR（<span class="arithmatex">\(C\)</span> 串联）</td>
+</tr>
+<tr>
+<td>带通</td>
+<td><span class="arithmatex">\(\omega_1\sim\omega_2\)</span></td>
+<td>RLC 串联/并联谐振回路</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>要点</strong>：滤波器实质是"用谐振或阻抗分压实现频率选择"，截止频率定义为 <span class="arithmatex">\(|H|\)</span> 下降到最大值的 <span class="arithmatex">\(1/\sqrt2\)</span>（−3 dB）处。</p>
+</blockquote>
+<hr />
+<h2 id="12_1">第 12 章 三相电路<a class="headerlink" href="#12_1" title="Permanent link">&para;</a></h2>
+<h3 id="121">12.1 本章导读<a class="headerlink" href="#121" title="Permanent link">&para;</a></h3>
+<p>三相制是电力系统的标准供电方式： <strong>对称三相电源</strong> 产生的瞬时功率恒定、便于产生旋转磁场、节省线路材料。本章重点是线量/相量关系与三相功率的计算。</p>
+<h3 id="122">12.2 对称三相电源<a class="headerlink" href="#122" title="Permanent link">&para;</a></h3>
+<p>三个幅值相等、频率相同、相位互差 <span class="arithmatex">\(120^\circ\)</span> 的正弦电压源：</p>
+<div class="arithmatex">\[u_A=U_m\cos\omega t,\quad u_B=U_m\cos(\omega t-120^\circ),\quad u_C=U_m\cos(\omega t+120^\circ)\]</div>
+<p>且 <span class="arithmatex">\(\dot{U}_A+\dot{U}_B+\dot{U}_C=0\)</span>（相量图闭合为等边三角形）。</p>
+<p><img alt="三相电源" src="../images/ch12_source.png" /></p>
+<p><em>图 12-1　对称三相电压的波形与相量图</em></p>
+<p>相序：A→B→C 依次滞后 <span class="arithmatex">\(120^\circ\)</span> 称 <strong>正序</strong>。</p>
+<h3 id="123-y">12.3 Y 形与 Δ 形联接<a class="headerlink" href="#123-y" title="Permanent link">&para;</a></h3>
+<p><img alt="Y形联接" src="../images/ch12_y.png" /></p>
+<p><em>图 12-2　Y 形联接：线电压是相电压的 <span class="arithmatex">\(\sqrt3\)</span> 倍，且超前 <span class="arithmatex">\(30^\circ\)</span></em></p>
+<table>
+<thead>
+<tr>
+<th>联接方式</th>
+<th>线电压与相电压</th>
+<th>线电流与相电流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Y（星形）</td>
+<td><span class="arithmatex">\(U_l=\sqrt3U_p\)</span>，线电压超前对应相电压 <span class="arithmatex">\(30^\circ\)</span></td>
+<td><span class="arithmatex">\(I_l=I_p\)</span></td>
+</tr>
+<tr>
+<td>Δ（三角形）</td>
+<td><span class="arithmatex">\(U_l=U_p\)</span></td>
+<td><span class="arithmatex">\(I_l=\sqrt3I_p\)</span>，线电流滞后对应相电流 <span class="arithmatex">\(30^\circ\)</span></td>
+</tr>
+</tbody>
+</table>
+<div class="arithmatex">\[\dot{U}_{AB}=\dot{U}_A-\dot{U}_B=\sqrt3\dot{U}_A\angle30^\circ\]</div>
+<h3 id="124">12.4 对称三相电路的计算<a class="headerlink" href="#124" title="Permanent link">&para;</a></h3>
+<p>对称三相电路可按 <strong>一相</strong> 计算（"一相法"）：</p>
+<ol>
+<li>把 Δ 负载等效为 Y 负载：<span class="arithmatex">\(Z_Y=Z_\Delta/3\)</span>；</li>
+<li>画出单相计算电路（中性点 N–N' 之间用理想导线连接，<span class="arithmatex">\(U_{NN'}=0\)</span>）；</li>
+<li>求得一相电流后，按对称关系写出其余两相；</li>
+<li>需要时再反变换回 Δ 中的相/线电流。</li>
+</ol>
+<blockquote>
+<p>三相四线制中，中线使各相相互独立（即使负载不对称也可分相计算）；中线不允许断开，否则中性点位移会造成三相电压严重不对称。</p>
+</blockquote>
+<h3 id="125">12.5 三相功率与测量<a class="headerlink" href="#125" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[P=\sqrt3U_lI_l\cos\varphi,\qquad Q=\sqrt3U_lI_l\sin\varphi,\qquad S=\sqrt3U_lI_l\]</div>
+<p>其中 <span class="arithmatex">\(\varphi\)</span> 仍是 <strong>相电压与相电流</strong> 的相位差。</p>
+<p><img alt="三相功率与二表法" src="../images/ch12_power.png" /></p>
+<p><em>图 12-3　二表法测三相功率；对称三相电路瞬时功率恒定</em></p>
+<p><strong>二表法</strong>：两只功率表按图示接入任意两线，则</p>
+<div class="arithmatex">\[P=P_1+P_2\]</div>
+<p>对三相三线制（无论负载对称与否）均成立；对称时 <span class="arithmatex">\(P_1=U_lI_l\cos(\varphi-30^\circ)\)</span>、<span class="arithmatex">\(P_2=U_lI_l\cos(\varphi+30^\circ)\)</span>。</p>
+<blockquote>
+<p><strong>要点</strong>：单相瞬时功率脉动（两倍频），而对称三相瞬时功率恒定 <span class="arithmatex">\(p=3U_pI_p\cos\varphi=P\)</span>，这是三相制的突出优点。</p>
+</blockquote>
+<hr />
+<h2 id="13_1">第 13 章 非正弦周期电流电路和信号的频谱<a class="headerlink" href="#13_1" title="Permanent link">&para;</a></h2>
+<h3 id="131">13.1 本章导读<a class="headerlink" href="#131" title="Permanent link">&para;</a></h3>
+<p>工程中的非正弦信号（方波、整流波形、PWM）可分解为 <strong>直流分量 + 各次谐波</strong> 。由于线性电路满足叠加定理，可用第 8、9 章的相量法 <strong>分次谐波</strong> 计算再叠加——这正是"谐波分析法"。</p>
+<h3 id="132">13.2 傅里叶级数展开<a class="headerlink" href="#132" title="Permanent link">&para;</a></h3>
+<p>满足狄利克雷条件的周期函数可展开为</p>
+<div class="arithmatex">\[f(t)=a_0+\sum_{k=1}^{\infty}\left[a_k\cos(k\omega_1t)+b_k\sin(k\omega_1t)\right]
+=A_0+\sum_{k=1}^{\infty}A_{km}\cos(k\omega_1t+\psi_k)\]</div>
+<p>其中 <span class="arithmatex">\(\omega_1=2\pi/T\)</span> 为基波角频率，<span class="arithmatex">\(A_0\)</span> 为直流分量。</p>
+<p><img alt="方波的傅里叶分解" src="../images/ch13_fourier.png" /></p>
+<p><em>图 13-1　方波分解为基波与各次谐波的叠加，以及对应的离散幅度频谱</em></p>
+<p>方波（奇函数、半波对称）的展开式：</p>
+<div class="arithmatex">\[f(t)=\frac{4A}{\pi}\left(\sin\omega_1t+\frac{1}{3}\sin3\omega_1t+\frac{1}{5}\sin5\omega_1t+\cdots\right)\]</div>
+<p>谐波幅值按 <span class="arithmatex">\(1/k\)</span> 衰减，且只含奇次谐波。</p>
+<h3 id="133">13.3 有效值、平均值与平均功率<a class="headerlink" href="#133" title="Permanent link">&para;</a></h3>
+<p><strong>有效值</strong>（方均根值）：</p>
+<div class="arithmatex">\[I=\sqrt{I_0^2+\sum_{k=1}^{\infty}I_k^2},\qquad I_k=\frac{I_{km}}{\sqrt2}\]</div>
+<p>即"直流分量平方 + 各次谐波有效值平方"之和再开方。</p>
+<p><strong>平均功率</strong>：</p>
+<div class="arithmatex">\[P=U_0I_0+\sum_{k=1}^{\infty}U_kI_k\cos\varphi_k\]</div>
+<p>不同频率的电压、电流 <strong>不产生平均功率</strong> （正交性），只有同次谐波才产生。</p>
+<h3 id="134">13.4 谐波分析法的计算步骤<a class="headerlink" href="#134" title="Permanent link">&para;</a></h3>
+<ol>
+<li>把非正弦激励分解为傅里叶级数（查表或用对称性化简）；</li>
+<li>对直流分量：电容开路、电感短路，用直流电路方法计算；</li>
+<li>对各次谐波：分别用相量法计算，注意 <span class="arithmatex">\(X_L(k\omega)=k\omega L\)</span>、<span class="arithmatex">\(X_C(k\omega)=\dfrac{1}{k\omega C}\)</span>；</li>
+<li>把各次谐波响应 <strong>时域叠加</strong>（不同频率的相量不能直接相加）；</li>
+<li>由叠加后的 <span class="arithmatex">\(u(t)\)</span>、<span class="arithmatex">\(i(t)\)</span> 求有效值与平均功率。</li>
+</ol>
+<blockquote>
+<p><strong>易错点</strong>：① 不同频率的相量 <strong>不能</strong> 画在同一相量图上；② 求有效值必须先时域叠加再平方积分，或按 <span class="arithmatex">\(\sqrt{\sum I_k^2}\)</span> 公式（不能把相量直接相加后取模）；③ 谐振可能发生在某次谐波上（<span class="arithmatex">\(k\omega_1=\omega_0\)</span>），会造成该次谐波电流异常放大。</p>
+</blockquote>
+<h3 id="135">13.5 频谱<a class="headerlink" href="#135" title="Permanent link">&para;</a></h3>
+<p>把各次谐波的幅值 <span class="arithmatex">\(A_{km}\)</span> 按频率排列即得 <strong>幅度频谱</strong>，相位排列得 <strong>相位频谱</strong>。周期信号的频谱是 <strong>离散谱</strong>，谱线间隔为 <span class="arithmatex">\(\omega_1\)</span>；非周期信号（如单个脉冲）的频谱是连续的（傅里叶变换）。</p>
+<hr />
+<h2 id="14_1">第 14 章 线性动态电路的复频域分析<a class="headerlink" href="#14_1" title="Permanent link">&para;</a></h2>
+<h3 id="141">14.1 本章导读<a class="headerlink" href="#141" title="Permanent link">&para;</a></h3>
+<p>拉普拉斯变换把 <strong>微分方程</strong> 变成 <strong>代数方程</strong>，并把初始条件自动纳入"附加电源"，是求解高阶动态电路最系统的方法，也是网络函数与稳定性分析的数学基础。</p>
+<h3 id="142">14.2 拉普拉斯变换及其性质<a class="headerlink" href="#142" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[F(s)=\int_{0_-}^{\infty}f(t)e^{-st}\,\mathrm{d}t,\qquad f(t)=\frac{1}{2\pi j}\int_{c-j\infty}^{c+j\infty}F(s)e^{st}\,\mathrm{d}s\]</div>
+<p>常用性质：</p>
+<table>
+<thead>
+<tr>
+<th>性质</th>
+<th>表达式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>线性</td>
+<td><span class="arithmatex">\(\mathscr{L}[af_1+bf_2]=aF_1+bF_2\)</span></td>
+</tr>
+<tr>
+<td>微分</td>
+<td><span class="arithmatex">\(\mathscr{L}\left[\dfrac{\mathrm{d}f}{\mathrm{d}t}\right]=sF(s)-f(0_-)\)</span></td>
+</tr>
+<tr>
+<td>积分</td>
+<td><span class="arithmatex">\(\mathscr{L}\left[\displaystyle\int_0^tf\,\mathrm{d}\xi\right]=\dfrac{F(s)}{s}\)</span></td>
+</tr>
+<tr>
+<td>延迟</td>
+<td><span class="arithmatex">\(\mathscr{L}[f(t-t_0)]=e^{-st_0}F(s)\)</span></td>
+</tr>
+<tr>
+<td>卷积</td>
+<td><span class="arithmatex">\(\mathscr{L}[f_1*f_2]=F_1(s)F_2(s)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>常用变换对：<span class="arithmatex">\(\delta(t)\leftrightarrow1\)</span>、<span class="arithmatex">\(\varepsilon(t)\leftrightarrow\dfrac1s\)</span>、<span class="arithmatex">\(e^{-at}\leftrightarrow\dfrac{1}{s+a}\)</span>、<span class="arithmatex">\(\cos\omega t\leftrightarrow\dfrac{s}{s^2+\omega^2}\)</span>。</p>
+<h3 id="143">14.3 运算电路<a class="headerlink" href="#143" title="Permanent link">&para;</a></h3>
+<p><img alt="复频域分析流程" src="../images/ch14_flow.png" /></p>
+<p><em>图 14-1　时域 → <span class="arithmatex">\(s\)</span> 域 → 时域的分析流程</em></p>
+<p><img alt="运算电路" src="../images/ch14_opcircuit.png" /></p>
+<p><em>图 14-2　R、L、C 的运算电路模型（初始条件化为附加电压源）</em></p>
+<table>
+<thead>
+<tr>
+<th>元件</th>
+<th>运算阻抗</th>
+<th>附加电源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电阻</td>
+<td><span class="arithmatex">\(R\)</span></td>
+<td>无</td>
+</tr>
+<tr>
+<td>电感</td>
+<td><span class="arithmatex">\(sL\)</span></td>
+<td><span class="arithmatex">\(Li(0_-)\)</span>（与 <span class="arithmatex">\(sL\)</span> 串联）</td>
+</tr>
+<tr>
+<td>电容</td>
+<td><span class="arithmatex">\(\dfrac{1}{sC}\)</span></td>
+<td><span class="arithmatex">\(\dfrac{u_C(0_-)}{s}\)</span>（串联）</td>
+</tr>
+</tbody>
+</table>
+<p>于是可用 <strong>直流电路的全部分析方法</strong>（结点法、回路法、戴维宁定理）在 <span class="arithmatex">\(s\)</span> 域求解，最后反变换回时域。</p>
+<h3 id="144">14.4 拉氏反变换<a class="headerlink" href="#144" title="Permanent link">&para;</a></h3>
+<p>用 <strong>部分分式展开</strong>：设 <span class="arithmatex">\(F(s)=\dfrac{N(s)}{D(s)}\)</span> 为真分式，<span class="arithmatex">\(D(s)\)</span> 的根（极点）决定展开形式。</p>
+<ul>
+<li>单极点：<span class="arithmatex">\(F(s)=\sum\dfrac{K_i}{s-p_i}\)</span>，则 <span class="arithmatex">\(f(t)=\sum K_ie^{p_it}\)</span>；</li>
+<li>共轭复极点：得衰减振荡项 <span class="arithmatex">\(e^{\alpha t}(A\cos\beta t+B\sin\beta t)\)</span>；</li>
+<li>重极点：出现 <span class="arithmatex">\(t^ne^{pt}\)</span> 项。</li>
+</ul>
+<h3 id="145">14.5 网络函数与极点、零点<a class="headerlink" href="#145" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[H(s)=\frac{R(s)}{E(s)}=\frac{N(s)}{D(s)}\]</div>
+<ul>
+<li><span class="arithmatex">\(H(s)\)</span> 的 <strong>极点</strong> 是 <span class="arithmatex">\(D(s)=0\)</span> 的根，决定自由响应的形式；</li>
+<li><strong>零点</strong> 影响各分量的幅值；</li>
+<li>冲激响应 <span class="arithmatex">\(h(t)=\mathscr{L}^{-1}[H(s)]\)</span>。</li>
+</ul>
+<p><img alt="极点分布与响应" src="../images/ch14_pole.png" /></p>
+<p><em>图 14-3　极点位置与响应变化规律的关系</em></p>
+<table>
+<thead>
+<tr>
+<th>极点位置</th>
+<th>响应</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左半开平面（实部 &lt; 0）</td>
+<td>衰减，电路 <strong>稳定</strong></td>
+</tr>
+<tr>
+<td>虚轴上（单极点）</td>
+<td>等幅振荡（临界稳定）</td>
+</tr>
+<tr>
+<td>右半平面（实部 &gt; 0）</td>
+<td>发散，电路 <strong>不稳定</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>要点</strong>：网络函数的分母与激励无关，只由网络结构与参数决定，故 <span class="arithmatex">\(D(s)=0\)</span> 即 <strong>特征方程</strong>；稳定性判据（如劳斯判据）即判断极点是否全部位于左半平面。</p>
+</blockquote>
+<hr />
+<h2 id="15_1">第 15 章 电路方程的矩阵形式<a class="headerlink" href="#15_1" title="Permanent link">&para;</a></h2>
+<h3 id="151">15.1 本章导读<a class="headerlink" href="#151" title="Permanent link">&para;</a></h3>
+<p>大规模网络需借助计算机求解，必须把电路方程写成 <strong>矩阵形式</strong>，其基础是图论中的关联矩阵 <span class="arithmatex">\(A\)</span>、回路矩阵 <span class="arithmatex">\(B\)</span>、割集矩阵 <span class="arithmatex">\(Q\)</span>。</p>
+<h3 id="152">15.2 关联矩阵与割集矩阵<a class="headerlink" href="#152" title="Permanent link">&para;</a></h3>
+<p>对有向图，定义 <strong>关联矩阵</strong>  <span class="arithmatex">\(A\)</span>（<span class="arithmatex">\(n-1\)</span> 行 × <span class="arithmatex">\(b\)</span> 列）：支路 <span class="arithmatex">\(j\)</span> 离开结点 <span class="arithmatex">\(i\)</span> 记 +1、指向结点记 −1、无关记 0。则 KCL 的矩阵形式为</p>
+<div class="arithmatex">\[\mathbf{A}\mathbf{i}=0\]</div>
+<p><strong>割集</strong>：把图分成两个分离部分所需切除的最少支路集合。<strong>基本割集矩阵</strong> <span class="arithmatex">\(Q_f\)</span> 描述割集与支路的关联关系，KCL 亦可写为 <span class="arithmatex">\(\mathbf{Q}_f\mathbf{i}=0\)</span>。</p>
+<p><img alt="有向图与割集" src="../images/ch15_cutset.png" /></p>
+<p><em>图 15-1　有向图、树与割集（闭合面切割的支路集合）</em></p>
+<p><strong>回路矩阵</strong> <span class="arithmatex">\(B_f\)</span>：基本回路与支路的关联矩阵，KVL 的矩阵形式为</p>
+<div class="arithmatex">\[\mathbf{B}_f\mathbf{u}=0\]</div>
+<p>三者满足 <span class="arithmatex">\(\mathbf{A}\mathbf{B}_f^{\mathrm T}=0\)</span>、<span class="arithmatex">\(\mathbf{Q}_f\mathbf{B}_f^{\mathrm T}=0\)</span> 等正交关系。</p>
+<h3 id="153">15.3 矩阵形式的电路方程<a class="headerlink" href="#153" title="Permanent link">&para;</a></h3>
+<p><img alt="矩阵分析法流程" src="../images/ch15_matrix.png" /></p>
+<p><em>图 15-2　从电路到矩阵方程的一般流程</em></p>
+<p><strong>结点电压法</strong>（以结点电压列向量 <span class="arithmatex">\(\mathbf{U}_n\)</span> 为未知量）：</p>
+<div class="arithmatex">\[\mathbf{A}\mathbf{Y}_b\mathbf{A}^{\mathrm T}\mathbf{U}_n=\mathbf{A}\mathbf{Y}_b\mathbf{U}_S-\mathbf{A}\mathbf{I}_S\]</div>
+<p>记 <span class="arithmatex">\(\mathbf{Y}_n=\mathbf{A}\mathbf{Y}_b\mathbf{A}^{\mathrm T}\)</span> 为结点导纳矩阵，则 <span class="arithmatex">\(\mathbf{Y}_n\mathbf{U}_n=\mathbf{J}_n\)</span>（结点电流源向量）。</p>
+<p><strong>回路电流法</strong>：</p>
+<div class="arithmatex">\[\mathbf{B}\mathbf{Z}_b\mathbf{B}^{\mathrm T}\mathbf{I}_l=\mathbf{B}\mathbf{Z}_b\mathbf{I}_S-\mathbf{B}\mathbf{U}_S\]</div>
+<p>记 <span class="arithmatex">\(\mathbf{Z}_l=\mathbf{B}\mathbf{Z}_b\mathbf{B}^{\mathrm T}\)</span> 为回路阻抗矩阵。</p>
+<p><strong>割集电压法</strong>：</p>
+<div class="arithmatex">\[\mathbf{Q}_f\mathbf{Y}_b\mathbf{Q}_f^{\mathrm T}\mathbf{U}_t=\mathbf{Q}_f\mathbf{Y}_b\mathbf{U}_S-\mathbf{Q}_f\mathbf{I}_S\]</div>
+<blockquote>
+<p><strong>要点</strong>：三种矩阵方程结构完全类似（"系数矩阵 = 拓扑矩阵 × 支路参数 × 拓扑矩阵转置"），理解这一模式即可不必死记；<span class="arithmatex">\(\mathbf{A}\)</span>、<span class="arithmatex">\(\mathbf{B}_f\)</span>、<span class="arithmatex">\(\mathbf{Q}_f\)</span> 都可写成"单位子矩阵 + 其余部分"的形式，便于计算机自动生成。</p>
+</blockquote>
+<hr />
+<h2 id="16_1">第 16 章 二端口网络<a class="headerlink" href="#16_1" title="Permanent link">&para;</a></h2>
+<h3 id="161">16.1 本章导读<a class="headerlink" href="#161" title="Permanent link">&para;</a></h3>
+<p>二端口网络是"黑箱"建模的典范：只需端口电压电流关系（四个参数），不必关心内部结构。掌握 Y、Z、T、H 四种参数及其互换、等效与连接方式。</p>
+<h3 id="162">16.2 端口变量与参数方程<a class="headerlink" href="#162" title="Permanent link">&para;</a></h3>
+<p><img alt="二端口网络" src="../images/ch16_twoport.png" /></p>
+<p><em>图 16-1　二端口网络的四个端口变量</em></p>
+<p><strong>Y 参数（导纳参数）</strong>：</p>
+<div class="arithmatex">\[\begin{cases}I_1=Y_{11}U_1+Y_{12}U_2\\ I_2=Y_{21}U_1+Y_{22}U_2\end{cases}\]</div>
+<p><strong>Z 参数（阻抗参数）</strong>：</p>
+<div class="arithmatex">\[\begin{cases}U_1=Z_{11}I_1+Z_{12}I_2\\ U_2=Z_{21}I_1+Z_{22}I_2\end{cases}\]</div>
+<p><strong>T 参数（传输参数）</strong>：</p>
+<div class="arithmatex">\[\begin{cases}U_1=AU_2-BI_2\\ I_1=CU_2-DI_2\end{cases}\]</div>
+<p><strong>H 参数（混合参数）</strong>：</p>
+<div class="arithmatex">\[\begin{cases}U_1=H_{11}I_1+H_{12}U_2\\ I_2=H_{21}I_1+H_{22}U_2\end{cases}\]</div>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>物理意义（以 Y 为例）</th>
+<th>互易条件</th>
+<th>对称条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Y</td>
+<td>$Y_{11}=\dfrac{I_1}{U_1}\Big</td>
+<td>_{U_2=0}$（输出短路输入导纳）</td>
+<td><span class="arithmatex">\(Y_{12}=Y_{21}\)</span></td>
+</tr>
+<tr>
+<td>Z</td>
+<td>$Z_{11}=\dfrac{U_1}{I_1}\Big</td>
+<td>_{I_2=0}$（输出开路输入阻抗）</td>
+<td><span class="arithmatex">\(Z_{12}=Z_{21}\)</span></td>
+</tr>
+<tr>
+<td>T</td>
+<td>$A=\dfrac{U_1}{U_2}\Big</td>
+<td>_{I_2=0}$</td>
+<td><span class="arithmatex">\(AD-BC=1\)</span></td>
+</tr>
+<tr>
+<td>H</td>
+<td>$H_{11}=\dfrac{U_1}{I_1}\Big</td>
+<td>_{U_2=0}$</td>
+<td><span class="arithmatex">\(H_{12}=-H_{21}\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>由线性电阻（无受控源）构成的网络必 <strong>互易</strong>；互易且结构对称则 <strong>对称</strong>。</p>
+</blockquote>
+<h3 id="163">16.3 等效电路<a class="headerlink" href="#163" title="Permanent link">&para;</a></h3>
+<p><img alt="T形与π形等效" src="../images/ch16_equiv.png" /></p>
+<p><em>图 16-2　二端口的 T 形（Z 参数）与 π 形（Y 参数）等效电路</em></p>
+<ul>
+<li>任意互易二端口可用 <strong>T 形</strong>（3 个阻抗）或 <strong>π 形</strong>（3 个导纳）等效；</li>
+<li>非互易（含受控源）时需加一个受控源才能等效。</li>
+</ul>
+<h3 id="164">16.4 连接方式<a class="headerlink" href="#164" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>连接</th>
+<th>参数关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>级联（链联）</td>
+<td><span class="arithmatex">\(\mathbf{T}=\mathbf{T}_1\mathbf{T}_2\cdots\mathbf{T}_n\)</span>（T 参数相乘）</td>
+</tr>
+<tr>
+<td>串联</td>
+<td><span class="arithmatex">\(\mathbf{Z}=\mathbf{Z}_1+\mathbf{Z}_2\)</span></td>
+</tr>
+<tr>
+<td>并联</td>
+<td><span class="arithmatex">\(\mathbf{Y}=\mathbf{Y}_1+\mathbf{Y}_2\)</span></td>
+</tr>
+<tr>
+<td>串并联/并串联</td>
+<td><span class="arithmatex">\(\mathbf{H}=\mathbf{H}_1+\mathbf{H}_2\)</span>（需满足端口条件）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>易错点</strong>：串、并联组合时若破坏端口条件（如电流不从同一端口进出），则参数不能直接相加，需用"端口条件检验"或改用其它方法。</p>
+</blockquote>
+<h3 id="165">16.5 其它<a class="headerlink" href="#165" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>回转器</strong>：<span class="arithmatex">\(u_1=-ri_2\)</span>、<span class="arithmatex">\(u_2=ri_1\)</span>，可把电容"回转"为电感，用于集成电感；</li>
+<li><strong>负阻抗变换器（NIC）</strong>：可实现负电阻、负电容；</li>
+<li>二端口参数还可用于求网络函数：<span class="arithmatex">\(H(s)\)</span> 由负载与参数组合得到，如 <span class="arithmatex">\(U_2/U_1\)</span>（电压增益）。</li>
+</ul>
+<hr />
+<h2 id="17">第 17 章 非线性电路<a class="headerlink" href="#17" title="Permanent link">&para;</a></h2>
+<h3 id="171">17.1 本章导读<a class="headerlink" href="#171" title="Permanent link">&para;</a></h3>
+<p>含非线性元件（二极管、晶体管、铁心线圈、电弧）的电路不能再用叠加定理，需用 <strong>图解法、小信号分析法、分段线性化法</strong>。工程上最重要的是" <strong>工作点 + 线性化</strong> "思想。</p>
+<h3 id="172">17.2 非线性元件<a class="headerlink" href="#172" title="Permanent link">&para;</a></h3>
+<p>非线性电阻的伏安特性 <span class="arithmatex">\(u=f(i)\)</span> 或 <span class="arithmatex">\(i=g(u)\)</span> 不是直线。定义两个电阻：</p>
+<ul>
+<li><strong>静态电阻</strong>：<span class="arithmatex">\(R=\dfrac{u_P}{i_P}\)</span>（工作点与原点连线斜率的倒数）；</li>
+<li><strong>动态电阻</strong>：<span class="arithmatex">\(R_d=\dfrac{\mathrm{d}u}{\mathrm{d}i}\Big|_P\)</span>（工作点处切线斜率的倒数）。</li>
+</ul>
+<p><img alt="非线性电阻的静态与动态电阻" src="../images/ch17_nonlinear.png" /></p>
+<p><em>图 17-1　非线性电阻伏安特性、静态电阻与动态电阻</em></p>
+<p>按特性还可分：<strong>单调型</strong>（如白炽灯）、<strong>压控型/流控型</strong>（如隧道二极管、辉光管，可能出现多值）。</p>
+<blockquote>
+<p>非线性电容（<span class="arithmatex">\(q=f(u)\)</span>）与非线性电感（<span class="arithmatex">\(\psi=f(i)\)</span>）同理，分别定义静态/动态电容、电感。</p>
+</blockquote>
+<h3 id="173">17.3 小信号分析法<a class="headerlink" href="#173" title="Permanent link">&para;</a></h3>
+<p>当电路中同时存在 <strong>直流偏置</strong>（大信号）与 <strong>小信号激励</strong> 时：</p>
+<ol>
+<li>令小信号为零，求直流工作点 <span class="arithmatex">\(Q(U_Q,I_Q)\)</span>；</li>
+<li>在工作点处把非线性元件线性化为动态电阻 <span class="arithmatex">\(R_d\)</span>；</li>
+<li>画 <strong>小信号等效电路</strong>（直流电源置零，非线性元件用 <span class="arithmatex">\(R_d\)</span> 代替），求小信号响应；</li>
+<li>实际响应 = 直流工作点 + 小信号响应。</li>
+</ol>
+<p><img alt="小信号分析法" src="../images/ch17_small_signal.png" /></p>
+<p><em>图 17-2　工作点附近线性化与小信号等效电路</em></p>
+<div class="arithmatex">\[i(t)\approx I_Q+\frac{u_S(t)}{R_d}\]</div>
+<p>这是 <strong>晶体管放大器</strong> 分析的理论基础。</p>
+<h3 id="174">17.4 图解法与分段线性化<a class="headerlink" href="#174" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>曲线相交法</strong>：把线性部分化为戴维宁等效，其负载线 <span class="arithmatex">\(u=U_{oc}-R_{eq}i\)</span> 与非线性特性曲线的交点即工作点；</li>
+<li><strong>分段线性化</strong>：把非线性特性用若干直线段近似（如二极管"理想开关 + 阈值电压 + 导通电阻"模型），每段用线性电路方法求解，再检验假设是否成立。</li>
+</ul>
+<blockquote>
+<p><strong>要点</strong>：非线性电路不满足叠加定理，但 <strong>替代定理、KCL、KVL、特勒根定理</strong> 仍然成立；含非线性元件的电路可能存在 <strong>多个工作点</strong>（多解），需结合物理意义取舍。</p>
+</blockquote>
+<hr />
+<h2 id="18">第 18 章 均匀传输线<a class="headerlink" href="#18" title="Permanent link">&para;</a></h2>
+<h3 id="181">18.1 本章导读<a class="headerlink" href="#181" title="Permanent link">&para;</a></h3>
+<p>当电路尺寸与信号波长可比（高频、长距离）时，必须用 <strong>分布参数</strong> 描述，电压电流是位置 <span class="arithmatex">\(x\)</span> 与时间 <span class="arithmatex">\(t\)</span> 的二元函数。本章的核心是 <strong>行波、特性阻抗、反射与驻波</strong> 。</p>
+<h3 id="182">18.2 分布参数模型与传输线方程<a class="headerlink" href="#182" title="Permanent link">&para;</a></h3>
+<p><img alt="传输线的分布参数模型" src="../images/ch18_line_model.png" /></p>
+<p><em>图 18-1　均匀传输线的微元模型：<span class="arithmatex">\(R_0\)</span>、<span class="arithmatex">\(L_0\)</span>、<span class="arithmatex">\(G_0\)</span>、<span class="arithmatex">\(C_0\)</span> 沿线路均匀分布</em></p>
+<p>由微元 <span class="arithmatex">\(\Delta x\)</span> 上 KVL、KCL 得 <strong>传输线方程（电报方程）</strong>：</p>
+<div class="arithmatex">\[-\frac{\partial u}{\partial x}=R_0i+L_0\frac{\partial i}{\partial t},\qquad
+-\frac{\partial i}{\partial x}=G_0u+C_0\frac{\partial u}{\partial t}\]</div>
+<p>正弦稳态下（相量形式）：</p>
+<div class="arithmatex">\[-\frac{\mathrm{d}\dot{U}}{\mathrm{d}x}=(R_0+j\omega L_0)\dot{I}=Z_0\dot{I},\qquad
+-\frac{\mathrm{d}\dot{I}}{\mathrm{d}x}=(G_0+j\omega C_0)\dot{U}=Y_0\dot{U}\]</div>
+<p>通解为 <strong>入射波 + 反射波</strong>：</p>
+<div class="arithmatex">\[\dot{U}(x)=A_1e^{-\gamma x}+A_2e^{\gamma x},\qquad \dot{I}(x)=\frac{1}{Z_C}\left(A_1e^{-\gamma x}-A_2e^{\gamma x}\right)\]</div>
+<p>传播常数 <span class="arithmatex">\(\gamma=\alpha+j\beta=\sqrt{Z_0Y_0}\)</span>，特性阻抗 <span class="arithmatex">\(Z_C=\sqrt{Z_0/Y_0}\)</span>。</p>
+<h3 id="183">18.3 行波、反射与驻波<a class="headerlink" href="#183" title="Permanent link">&para;</a></h3>
+<p><img alt="沿线电压分布" src="../images/ch18_wave.png" /></p>
+<p><em>图 18-2　行波、驻波与行驻波三种情形下电压有效值沿线的分布</em></p>
+<p>反射系数：</p>
+<div class="arithmatex">\[\Gamma=\frac{Z_L-Z_C}{Z_L+Z_C}\]</div>
+<table>
+<thead>
+<tr>
+<th>终端条件</th>
+<th><span class="arithmatex">\(\Gamma\)</span></th>
+<th>沿线电压分布</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(Z_L=Z_C\)</span>（匹配）</td>
+<td>0</td>
+<td>行波，幅值沿线不变</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(Z_L=0\)</span>（短路）/ <span class="arithmatex">\(\infty\)</span>（开路）</td>
+<td><span class="arithmatex">\(-1\)</span> / <span class="arithmatex">\(+1\)</span></td>
+<td>驻波，出现电压零点与波腹</td>
+</tr>
+<tr>
+<td>一般 <span class="arithmatex">\(Z_L\)</span></td>
+<td>$0&lt;</td>
+<td>\Gamma</td>
+</tr>
+</tbody>
+</table>
+<p>驻波比（电压驻波比）：<span class="arithmatex">\(\rho=\dfrac{1+|\Gamma|}{1-|\Gamma|}\)</span>。</p>
+<p>无损耗线（<span class="arithmatex">\(R_0=G_0=0\)</span>）：<span class="arithmatex">\(Z_C=\sqrt{L_0/C_0}\)</span> 为 <strong>纯电阻</strong>，<span class="arithmatex">\(\gamma=j\beta\)</span>，<span class="arithmatex">\(\beta=\omega\sqrt{L_0C_0}\)</span>，相速 <span class="arithmatex">\(v=\dfrac{1}{\sqrt{L_0C_0}}\)</span>，波长 <span class="arithmatex">\(\lambda=\dfrac{2\pi}{\beta}=\dfrac{v}{f}\)</span>。</p>
+<h3 id="184-4">18.4 λ/4 阻抗变换与阻抗匹配<a class="headerlink" href="#184-4" title="Permanent link">&para;</a></h3>
+<p><img alt="四分之一波长变换器" src="../images/ch18_quarter.png" /></p>
+<p><em>图 18-3　<span class="arithmatex">\(\lambda/4\)</span> 阻抗变换器实现阻抗匹配</em></p>
+<p>无损耗线上，输入阻抗与负载阻抗的关系：</p>
+<div class="arithmatex">\[Z_{in}=Z_C\frac{Z_L+jZ_C\tan\beta l}{Z_C+jZ_L\tan\beta l}\]</div>
+<ul>
+<li><span class="arithmatex">\(\beta l=\dfrac{2\pi}{\lambda}\cdot\dfrac{\lambda}{4}=\dfrac{\pi}{2}\)</span> 时，<span class="arithmatex">\(Z_{in}=\dfrac{Z_C^2}{Z_L}\)</span>（<strong>阻抗倒置</strong>）；</li>
+<li>取 <span class="arithmatex">\(Z_C=\sqrt{Z_C' Z_L}\)</span> 即可使 <span class="arithmatex">\(Z_{in}=Z_C'\)</span>，实现 <strong>无反射匹配</strong>；</li>
+<li><span class="arithmatex">\(l=\lambda/2\)</span> 时 <span class="arithmatex">\(Z_{in}=Z_L\)</span>（半波重复性）。</li>
+</ul>
+<h3 id="185">18.5 本章要点<a class="headerlink" href="#185" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>特性阻抗</td>
+<td>无损耗线为纯电阻 <span class="arithmatex">\(\sqrt{L_0/C_0}\)</span></td>
+</tr>
+<tr>
+<td>匹配</td>
+<td><span class="arithmatex">\(Z_L=Z_C\)</span> 时无反射，传输效率最高</td>
+</tr>
+<tr>
+<td>驻波</td>
+<td>全反射时电压/电流出现波节、波腹，相距 <span class="arithmatex">\(\lambda/4\)</span></td>
+</tr>
+<tr>
+<td>λ/4 线</td>
+<td>阻抗倒置、可作匹配与绝缘支撑</td>
+</tr>
+<tr>
+<td>波速</td>
+<td>架空线接近光速，电缆约 <span class="arithmatex">\(2\times10^8\)</span> m/s</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 ZhangBinbin/All Rights Reserved.
+    </div>
+  
+  
+</div>
+      
+        <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://iamzhangbinbin.github.io/" target="_blank" rel="noopener" title="Wechat" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M385.2 167.6c6.4 0 12.6.3 18.8 1.1C387.4 90.3 303.3 32 207.7 32 100.5 32 13 104.8 13 197.4c0 53.4 29.3 97.5 77.9 131.6l-19.3 58.6 68-34.1c24.4 4.8 43.8 9.7 68.2 9.7 6.2 0 12.1-.3 18.3-.8-4-12.9-6.2-26.6-6.2-40.8-.1-84.9 72.9-154 165.3-154m-104.5-52.9c14.5 0 24.2 9.7 24.2 24.4 0 14.5-9.7 24.2-24.2 24.2-14.8 0-29.3-9.7-29.3-24.2.1-14.7 14.6-24.4 29.3-24.4m-136.4 48.6c-14.5 0-29.3-9.7-29.3-24.2 0-14.8 14.8-24.4 29.3-24.4 14.8 0 24.4 9.7 24.4 24.4 0 14.6-9.6 24.2-24.4 24.2M563 319.4c0-77.9-77.9-141.3-165.4-141.3-92.7 0-165.4 63.4-165.4 141.3S305 460.7 397.6 460.7c19.3 0 38.9-5.1 58.6-9.9l53.4 29.3-14.8-48.6C534 402.1 563 363.2 563 319.4m-219.1-24.5c-9.7 0-19.3-9.7-19.3-19.6 0-9.7 9.7-19.3 19.3-19.3 14.8 0 24.4 9.7 24.4 19.3 0 10-9.7 19.6-24.4 19.6m107.1 0c-9.7 0-19.3-9.7-19.3-19.6 0-9.7 9.7-19.3 19.3-19.3 14.5 0 24.4 9.7 24.4 19.3.1 10-9.9 19.6-24.4 19.6"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://iamzhangbinbin.github.io/" target="_blank" rel="noopener" title="telegram" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M248 8C111.033 8 0 119.033 0 256s111.033 248 248 248 248-111.033 248-248S384.967 8 248 8m114.952 168.66c-3.732 39.215-19.881 134.378-28.1 178.3-3.476 18.584-10.322 24.816-16.948 25.425-14.4 1.326-25.338-9.517-39.287-18.661-21.827-14.308-34.158-23.215-55.346-37.177-24.485-16.135-8.612-25 5.342-39.5 3.652-3.793 67.107-61.51 68.335-66.746.153-.655.3-3.1-1.154-4.384s-3.59-.849-5.135-.5q-3.283.746-104.608 69.142-14.845 10.194-26.894 9.934c-8.855-.191-25.888-5.006-38.551-9.123-15.531-5.048-27.875-7.717-26.8-16.291q.84-6.7 18.45-13.7 108.446-47.248 144.628-62.3c68.872-28.647 83.183-33.623 92.511-33.789 2.052-.034 6.639.474 9.61 2.885a10.45 10.45 0 0 1 3.53 6.716 43.8 43.8 0 0 1 .417 9.769"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://iamzhangbinbin.github.io/" target="_blank" rel="noopener" title="iamzhangbinbin.github.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8l164.9-188.5L26.8 48h145.6l100.5 132.9zm-24.8 373.8h39.1L151.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://iamzhangbinbin.github.io/" target="_blank" rel="noopener" title="iamzhangbinbin.github.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="mailto:<z466302@126.com>" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M64 112c-8.8 0-16 7.2-16 16v22.1l172.5 141.6c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16zM48 212.2V384c0 8.8 7.2 16 16 16h384c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0zM0 128c0-35.3 28.7-64 64-64h384c35.3 0 64 28.7 64 64v256c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://iamzhangbinbin.github.io/" target="_blank" rel="noopener" title="iamzhangbinbin.github.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M488.6 104.1c16.7 18.1 24.4 39.7 23.3 65.7v202.4c-.4 26.4-9.2 48.1-26.5 65.1-17.2 17-39.1 25.9-65.5 26.7H92.02c-26.45-.8-48.21-9.8-65.28-27.2C9.682 419.4.767 396.5 0 368.2V169.8c.767-26 9.682-47.6 26.74-65.7C43.81 87.75 65.57 78.77 92.02 78h29.38L96.05 52.19c-5.75-5.73-8.63-13-8.63-21.79 0-8.8 2.88-16.06 8.63-21.797C101.8 2.868 109.1 0 117.9 0q13.2 0 21.9 8.603L213.1 78h88l74.5-69.397C381.7 2.868 389.2 0 398 0q13.2 0 21.9 8.603c5.7 5.737 8.6 12.997 8.6 21.797 0 8.79-2.9 16.06-8.6 21.79L394.6 78h29.3c26.4.77 48 9.75 64.7 26.1m-38.8 69.7c-.4-9.6-3.7-17.4-10.7-23.5-5.2-6.1-14-9.4-22.7-9.8H96.05c-9.59.4-17.45 3.7-23.58 9.8-6.14 6.1-9.4 13.9-9.78 23.5v194.4c0 9.2 3.26 17 9.78 23.5s14.38 9.8 23.58 9.8H416.4c9.2 0 17-3.3 23.3-9.8s9.7-14.3 10.1-23.5zm-264.3 42.7c6.3 6.3 9.7 14.1 10.1 23.2V273c-.4 9.2-3.7 16.9-9.8 23.2-6.2 6.3-14 9.5-23.6 9.5s-17.5-3.2-23.6-9.5-9.4-14-9.8-23.2v-33.3c.4-9.1 3.8-16.9 10.1-23.2s13.2-9.6 23.3-10c9.2.4 17 3.7 23.3 10m191.5 0c6.3 6.3 9.7 14.1 10.1 23.2V273c-.4 9.2-3.7 16.9-9.8 23.2s-14 9.5-23.6 9.5-17.4-3.2-23.6-9.5c-7-6.3-9.4-14-9.7-23.2v-33.3c.3-9.1 3.7-16.9 10-23.2s14.1-9.6 23.3-10c9.2.4 17 3.7 23.3 10"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../../..", "features": ["navigation.instant", "navigation.instant.progress", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.prune", "navigation.indexes", "toc.integrate", "navigation.top", "search.suggest", "search.highlight", "search.share", "header.autohide", "announce.dismiss", "content.code.copy", "content.code.annotate", "content.tabs.link", "content.tooltips"], "search": "../../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.13a4f30d.min.js"></script>
+      
+        <script src="../../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
